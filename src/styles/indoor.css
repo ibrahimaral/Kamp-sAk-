@@ -1,0 +1,691 @@
+/* ============================================================================
+   360° Indoor Street-View Viewer & 4-Floor 2D Blueprint (A Blok)
+   ============================================================================ */
+.indoor360-dialog {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 18px;
+  border: 0;
+  background: transparent;
+}
+
+.indoor360-dialog::backdrop {
+  background: rgba(10, 20, 40, 0.72);
+  backdrop-filter: blur(5px);
+}
+
+.indoor360-dialog[open] {
+  display: grid;
+  place-items: center;
+}
+
+.indoor360-shell {
+  width: min(1240px, 96vw);
+  height: min(820px, 92vh);
+  display: flex;
+  flex-direction: column;
+  background: var(--bseu-navy);
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 30px 90px rgba(0, 0, 0, 0.45);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.indoor360-header {
+  padding: 14px 20px;
+  background: var(--bseu-navy);
+  color: var(--bseu-white);
+  border-bottom: 3px solid var(--bseu-bordo);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-shrink: 0;
+}
+
+.indoor360-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  color: #f4a3b1;
+}
+
+.indoor360-title {
+  margin: 3px 0 2px;
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.indoor360-room-pill {
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: var(--bseu-bordo);
+  color: var(--bseu-white);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.indoor360-context {
+  margin: 0;
+  font-size: 12px;
+  color: #cdd8ec;
+}
+
+.indoor360-header-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.indoor360-route-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 20px;
+  background: #162b52;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  overflow-x: auto;
+  flex-shrink: 0;
+}
+
+.indoor360-route-label {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: #cdd8ec;
+  white-space: nowrap;
+}
+
+.indoor360-route-steps {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.indoor360-route-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 11.5px;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.indoor360-route-chip.is-current {
+  background: var(--bseu-white);
+  color: var(--bseu-navy);
+  border-color: var(--bseu-white);
+}
+
+.indoor360-route-chip.is-goal:not(.is-current) {
+  border-color: #f4a3b1;
+  background: rgba(122, 22, 40, 0.55);
+}
+
+.indoor360-step-num {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--bseu-bordo);
+  color: #ffffff;
+  display: grid;
+  place-items: center;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.indoor360-viewport {
+  position: relative;
+  flex: 1;
+  width: 100%;
+  min-height: 0;
+  background: #0d1a33;
+  cursor: grab;
+}
+
+.indoor360-viewport:active {
+  cursor: grabbing;
+}
+
+/* Google Maps Street View style directional 3D hotspots */
+.pano-hotspot {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 8px 13px;
+  border-radius: 999px;
+  border: 2px solid rgba(255, 255, 255, 0.85);
+  background: rgba(15, 30, 58, 0.88);
+  color: #ffffff;
+  font-family: var(--font-body);
+  cursor: pointer;
+  white-space: nowrap;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.38);
+  transition: transform 0.16s ease, background-color 0.16s ease;
+}
+
+.pano-hotspot:hover {
+  transform: scale(1.07);
+  background: var(--bseu-bordo);
+}
+
+.pano-hotspot.is-target {
+  background: var(--bseu-bordo);
+  border-color: #ffffff;
+  box-shadow: 0 0 0 4px rgba(122, 22, 40, 0.35), 0 10px 26px rgba(0, 0, 0, 0.45);
+}
+
+.pano-hotspot-icon {
+  display: grid;
+  place-items: center;
+  color: #f4c6ce;
+}
+
+.pano-hotspot-text {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  gap: 1px;
+}
+
+.pano-hotspot-text strong {
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.pano-hotspot-text small {
+  font-size: 10px;
+  color: #d7e1f2;
+}
+
+.pano-target-chip {
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: #ffffff;
+  color: var(--bseu-bordo);
+  font-size: 9.5px;
+  font-weight: 800;
+}
+
+.indoor360-room-bar {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  right: 12px;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  overflow-x: auto;
+  pointer-events: none;
+}
+
+.indoor360-floor-tabs {
+  pointer-events: auto;
+  display: inline-flex;
+  gap: 3px;
+  padding: 3px;
+  border-radius: 10px;
+  background: rgba(15, 30, 58, 0.88);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  backdrop-filter: blur(8px);
+  flex-shrink: 0;
+}
+
+.indoor360-floor-btn {
+  padding: 5px 9px;
+  border-radius: 7px;
+  border: 0;
+  background: transparent;
+  color: #cdd8ec;
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 0.14s ease, color 0.14s ease;
+}
+
+.indoor360-floor-btn:hover {
+  color: #ffffff;
+}
+
+.indoor360-floor-btn.is-active {
+  background: var(--bseu-bordo);
+  color: #ffffff;
+}
+
+.indoor360-jump-btn {
+  pointer-events: auto;
+  display: flex;
+  flex-direction: column;
+  padding: 5px 10px;
+  border-radius: 9px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: rgba(15, 30, 58, 0.8);
+  backdrop-filter: blur(8px);
+  color: #ffffff;
+  font-family: inherit;
+  cursor: pointer;
+  white-space: nowrap;
+  text-align: left;
+}
+
+.indoor360-jump-btn span {
+  font-size: 9.5px;
+  color: #c2d0e6;
+}
+
+.indoor360-jump-btn strong {
+  font-size: 11px;
+}
+
+.indoor360-jump-btn.is-active {
+  background: var(--bseu-bordo);
+  border-color: #ffffff;
+}
+
+.indoor360-jump-btn.is-target:not(.is-active) {
+  border-color: #f4a3b1;
+}
+
+.indoor360-footer-bar {
+  position: absolute;
+  bottom: 14px;
+  left: 14px;
+  right: 14px;
+  z-index: 20;
+  padding: 12px 16px;
+  border-radius: 13px;
+  background: rgba(15, 30, 58, 0.88);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.indoor360-desc {
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.4;
+  flex: 1;
+  min-width: 240px;
+}
+
+.indoor360-mode-note {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11px;
+  color: #cdd8ec;
+}
+
+.indoor360-mode-note code {
+  padding: 1px 5px;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+}
+
+.indoor360-jump-target-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 13px;
+  border-radius: 9px;
+  border: 0;
+  background: var(--bseu-bordo);
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.indoor360-jump-target-btn:hover {
+  background: var(--bseu-bordo-hover);
+}
+
+/* ============================================================================
+   Interactive 4-Floor 2D A Blok Floor Plan (Kroki) + Animated Walking Route
+   ============================================================================ */
+.indoor-mode-switch {
+  display: inline-flex;
+  padding: 3px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  gap: 3px;
+}
+
+.indoor-mode-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 11px;
+  border: 0;
+  border-radius: 7px;
+  background: transparent;
+  color: #dce6f7;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.indoor-mode-btn.is-active {
+  background: var(--bseu-bordo);
+  color: #ffffff;
+}
+
+.floorplan-root {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  background: #f5f7fb;
+}
+
+.floorplan-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 12px 20px;
+  background: var(--bseu-white);
+  border-bottom: 1px solid var(--bseu-navy-border);
+}
+
+.floorplan-tabs {
+  display: inline-flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.floorplan-tab-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 13px;
+  border-radius: 9px;
+  border: 1px solid var(--bseu-navy-border);
+  background: var(--bseu-surface);
+  color: var(--bseu-navy);
+  font-family: inherit;
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.floorplan-tab-btn:hover {
+  border-color: var(--bseu-bordo);
+}
+
+.floorplan-tab-btn.is-active {
+  background: var(--bseu-navy);
+  border-color: var(--bseu-navy);
+  color: #ffffff;
+}
+
+.floorplan-target-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #16a34a;
+  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.8);
+}
+
+.floorplan-subtitle {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--bseu-muted);
+}
+
+.floorplan-body {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: 1fr 330px;
+  gap: 18px;
+  padding: 18px 20px;
+  overflow-y: auto;
+}
+
+.floorplan-svg-wrap {
+  background: var(--bseu-white);
+  border: 1px solid var(--bseu-navy-border);
+  border-radius: 14px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.floorplan-svg {
+  width: 100%;
+  height: auto;
+  max-height: 520px;
+  display: block;
+}
+
+.fp-room-group:hover rect:first-child {
+  filter: brightness(0.97);
+}
+
+.fp-animated-route {
+  animation: fp-dash-flow 1.1s linear infinite;
+}
+
+@keyframes fp-dash-flow {
+  from {
+    stroke-dashoffset: 36;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fp-animated-route {
+    animation: none;
+  }
+}
+
+.floorplan-legend {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding-top: 8px;
+  border-top: 1px solid var(--bseu-navy-border);
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--bseu-muted);
+}
+
+.floorplan-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.fp-dot {
+  width: 11px;
+  height: 11px;
+  border-radius: 3px;
+  display: inline-block;
+}
+
+.fp-dot.is-route {
+  background: var(--bseu-bordo);
+}
+
+.fp-dot.is-camera {
+  background: #6d28d9;
+}
+
+.fp-dot.is-target {
+  background: #15803d;
+}
+
+.fp-dot.is-stairs {
+  background: var(--bseu-navy);
+}
+
+.fp-nearby-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.fp-nearby-chip {
+  padding: 3px 8px;
+  border-radius: 6px;
+  background: var(--bseu-surface);
+  border: 1px solid var(--bseu-navy-border);
+  color: var(--bseu-navy);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.floorplan-side-card {
+  background: var(--bseu-white);
+  border: 1px solid var(--bseu-navy-border);
+  border-radius: 14px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.fp-card-code {
+  display: inline-block;
+  padding: 3px 9px;
+  border-radius: 6px;
+  background: var(--bseu-bordo);
+  color: #ffffff;
+  font-size: 10.5px;
+  font-weight: 800;
+  margin-bottom: 6px;
+}
+
+.fp-card-head h2 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 17px;
+  font-weight: 800;
+  color: var(--bseu-navy);
+}
+
+.fp-card-desc {
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--bseu-muted);
+}
+
+.fp-directions-box {
+  padding: 12px 14px;
+  border-radius: 11px;
+  background: var(--bseu-navy-soft);
+  border: 1px solid var(--bseu-navy-border);
+}
+
+.fp-directions-title {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12.5px;
+  color: var(--bseu-navy);
+  margin-bottom: 8px;
+}
+
+.fp-directions-title svg {
+  color: var(--bseu-bordo);
+}
+
+.fp-directions-list {
+  margin: 0;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 12px;
+  line-height: 1.45;
+  color: var(--bseu-navy);
+}
+
+.fp-floor-jump-btn,
+.fp-open-360-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 0;
+  font-family: inherit;
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.fp-floor-jump-btn {
+  background: var(--bseu-bordo);
+  color: #ffffff;
+}
+
+.fp-open-360-btn {
+  background: var(--bseu-navy);
+  color: #ffffff;
+}
+
+.fp-open-360-btn:hover {
+  background: var(--bseu-bordo);
+}
+
+.fp-hint {
+  margin: auto 0 0;
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  font-size: 11.5px;
+  color: var(--bseu-muted);
+  line-height: 1.4;
+}
+
+@media (max-width: 900px) {
+  .floorplan-body {
+    grid-template-columns: 1fr;
+  }
+}

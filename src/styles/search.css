@@ -1,0 +1,314 @@
+/* ============================================================================
+   Unified Global Search Command Palette (Ctrl+K)
+   ============================================================================ */
+.gsearch-dialog {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 64px 16px 24px;
+  border: 0;
+  background: transparent;
+}
+
+.gsearch-dialog:modal {
+  overscroll-behavior: contain;
+}
+
+.gsearch-dialog::backdrop {
+  background: rgba(15, 30, 58, 0.52);
+  backdrop-filter: blur(4px);
+}
+
+.gsearch-dialog[open] {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.gsearch-sheet {
+  width: min(720px, 100%);
+  max-height: min(640px, calc(100vh - 96px));
+  display: flex;
+  flex-direction: column;
+  background: var(--bseu-white);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 28px 80px rgba(15, 30, 58, 0.36);
+  border: 1px solid rgba(15, 30, 58, 0.16);
+}
+
+.gsearch-input-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 16px;
+  background: var(--bseu-white);
+  border-bottom: 1px solid var(--bseu-navy-border);
+}
+
+.gsearch-input-icon {
+  color: var(--bseu-bordo);
+  flex-shrink: 0;
+}
+
+.gsearch-input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  outline: none;
+  background: transparent;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--bseu-navy);
+}
+
+.gsearch-input::placeholder {
+  color: var(--bseu-muted);
+}
+
+.gsearch-kbd {
+  padding: 3px 7px;
+  border-radius: 6px;
+  background: var(--bseu-navy-soft);
+  border: 1px solid var(--bseu-navy-border);
+  color: var(--bseu-muted);
+  font-family: inherit;
+  font-size: 10.5px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.gsearch-close-btn {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  border: 1px solid var(--bseu-navy-border);
+  background: var(--bseu-surface);
+  color: var(--bseu-navy);
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.gsearch-close-btn:hover {
+  background: var(--bseu-bordo);
+  border-color: var(--bseu-bordo);
+  color: var(--bseu-white);
+}
+
+.gsearch-scope-bar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 16px;
+  background: var(--bseu-surface);
+  border-bottom: 1px solid var(--bseu-navy-border);
+  overflow-x: auto;
+  flex-shrink: 0;
+}
+
+.gsearch-scope-btn {
+  padding: 5px 11px;
+  border-radius: 999px;
+  border: 1px solid var(--bseu-navy-border);
+  background: var(--bseu-white);
+  color: var(--bseu-muted);
+  font-family: inherit;
+  font-size: 11.5px;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.gsearch-scope-btn:hover {
+  border-color: var(--bseu-bordo);
+  color: var(--bseu-navy);
+}
+
+.gsearch-scope-btn.is-active {
+  background: var(--bseu-navy);
+  border-color: var(--bseu-navy);
+  color: var(--bseu-white);
+}
+
+.gsearch-section-label {
+  padding: 9px 16px 6px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: var(--bseu-muted);
+  background: var(--bseu-white);
+  flex-shrink: 0;
+}
+
+.gsearch-featured-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--bseu-bordo);
+}
+
+.gsearch-list {
+  margin: 0;
+  padding: 4px 10px 10px;
+  list-style: none;
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.gsearch-item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 10px 12px;
+  border-radius: 11px;
+  border: 1px solid transparent;
+  background: transparent;
+  text-align: left;
+  font-family: inherit;
+  cursor: pointer;
+  transition: background-color 0.12s ease, border-color 0.12s ease;
+}
+
+.gsearch-item.is-active {
+  background: var(--bseu-bordo-soft);
+  border-color: var(--bseu-bordo-border);
+}
+
+.gsearch-item-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  color: var(--bseu-white);
+  background: var(--bseu-bordo);
+}
+
+.gsearch-item-icon.is-room {
+  background: #15803d;
+}
+
+.gsearch-item-icon.is-building {
+  background: var(--bseu-navy);
+}
+
+.gsearch-item-copy {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.gsearch-item-top {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  min-width: 0;
+}
+
+.gsearch-item-badge {
+  flex-shrink: 0;
+  padding: 2px 6px;
+  border-radius: 5px;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  background: var(--bseu-bordo);
+  color: var(--bseu-white);
+}
+
+.gsearch-item-badge.is-room {
+  background: #15803d;
+}
+
+.gsearch-item-badge.is-building {
+  background: var(--bseu-navy);
+}
+
+.gsearch-item-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--bseu-navy);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.gsearch-item-sub {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11.5px;
+  color: var(--bseu-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.gsearch-item-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--bseu-bordo);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.gsearch-empty {
+  padding: 28px 16px;
+  text-align: center;
+  font-size: 13px;
+  color: var(--bseu-muted);
+}
+
+.gsearch-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 9px 16px;
+  background: var(--bseu-surface);
+  border-top: 1px solid var(--bseu-navy-border);
+  font-size: 11px;
+  color: var(--bseu-muted);
+  flex-shrink: 0;
+}
+
+.gsearch-footer kbd {
+  padding: 1px 5px;
+  border-radius: 4px;
+  background: var(--bseu-white);
+  border: 1px solid var(--bseu-navy-border);
+  color: var(--bseu-navy);
+  font-family: inherit;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+@media (max-width: 640px) {
+  .gsearch-dialog {
+    padding: 18px 10px;
+  }
+
+  .gsearch-item-action,
+  .gsearch-footer span:last-child {
+    display: none;
+  }
+}

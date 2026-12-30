@@ -1,0 +1,658 @@
+/* ============================================================================
+   Top Corporate Header HUD
+   ============================================================================ */
+.hud-header {
+  position: fixed;
+  top: 16px;
+  left: 16px;
+  right: 16px;
+  z-index: 30;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  pointer-events: none;
+}
+
+.hud-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  pointer-events: none;
+}
+
+.brand-card {
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 9px 14px 9px 10px;
+  background: var(--glass-bg);
+  backdrop-filter: blur(14px);
+  border: 1px solid var(--bseu-navy-border);
+  border-left: 4px solid var(--bseu-bordo);
+  border-radius: 14px;
+  box-shadow: var(--shadow-soft);
+}
+
+.brand-emblem {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.brand-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.brand-eyebrow {
+  font-family: var(--font-display);
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: var(--bseu-bordo);
+}
+
+.brand-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--bseu-navy);
+  line-height: 1.2;
+}
+
+.stage-pill {
+  margin-left: 4px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 10px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--bseu-navy);
+  color: var(--bseu-white);
+  font-family: var(--font-body);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 0.16s ease, transform 0.14s ease, box-shadow 0.16s ease;
+}
+
+.stage-pill:hover {
+  background: var(--bseu-bordo);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(122, 22, 40, 0.28);
+}
+
+.global-search-trigger {
+  pointer-events: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 12px;
+  border-radius: 12px;
+  border: 1px solid var(--bseu-navy-border);
+  background: var(--glass-bg);
+  backdrop-filter: blur(14px);
+  color: var(--bseu-navy);
+  font-family: var(--font-body);
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: var(--shadow-soft);
+  transition: border-color 0.16s ease, background-color 0.16s ease, transform 0.14s ease;
+}
+
+.global-search-trigger:hover {
+  border-color: var(--bseu-bordo);
+  background: var(--bseu-white);
+  transform: translateY(-1px);
+}
+
+.global-search-trigger svg {
+  color: var(--bseu-bordo);
+  flex-shrink: 0;
+}
+
+.global-search-trigger-label {
+  color: var(--bseu-muted);
+  font-weight: 500;
+}
+
+.global-search-kbd {
+  padding: 2px 6px;
+  border-radius: 5px;
+  background: var(--bseu-navy-soft);
+  border: 1px solid var(--bseu-navy-border);
+  color: var(--bseu-navy);
+  font-family: var(--font-body);
+  font-size: 10.5px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.directory-toggle-btn {
+  pointer-events: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: var(--glass-navy);
+  color: var(--bseu-white);
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: var(--shadow-soft);
+  transition: background-color 0.18s ease, transform 0.18s ease;
+}
+
+.directory-toggle-btn:hover {
+  background: var(--bseu-bordo);
+}
+
+.directory-toggle-btn.is-active {
+  background: var(--bseu-bordo);
+}
+
+.directory-count {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.18);
+  font-size: 11.5px;
+  font-weight: 700;
+}
+
+/* ============================================================================
+   Collapsible Campus Directory Panel
+   ============================================================================ */
+.directory-panel {
+  position: fixed;
+  top: 76px;
+  right: 16px;
+  z-index: 30;
+  width: min(330px, calc(100vw - 32px));
+  max-height: calc(100vh - 180px);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 14px;
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(16px);
+  border: 1px solid var(--bseu-navy-border);
+  border-radius: 16px;
+  box-shadow: var(--shadow-lg);
+}
+
+.directory-search-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.directory-search-icon {
+  position: absolute;
+  left: 11px;
+  color: var(--bseu-muted);
+  pointer-events: none;
+}
+
+.directory-search-input {
+  width: 100%;
+  padding: 9px 12px 9px 34px;
+  border-radius: 10px;
+  border: 1px solid var(--bseu-navy-border);
+  background: var(--bseu-surface);
+  font-family: inherit;
+  font-size: 13px;
+  color: var(--bseu-navy);
+}
+
+.directory-search-input:focus {
+  outline: 2px solid var(--bseu-bordo);
+  border-color: transparent;
+  background: var(--bseu-white);
+}
+
+.directory-filter-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+  padding: 4px;
+  background: var(--bseu-navy-soft);
+  border-radius: 10px;
+}
+
+.directory-filter-btn {
+  padding: 6px 8px;
+  border: 0;
+  border-radius: 7px;
+  background: transparent;
+  color: var(--bseu-muted);
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.directory-filter-btn.is-active {
+  background: var(--bseu-navy);
+  color: var(--bseu-white);
+}
+
+.directory-list {
+  margin: 0;
+  padding: 0 2px 0 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  overflow-y: auto;
+}
+
+.directory-item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 10px;
+  border: 1px solid transparent;
+  border-radius: 11px;
+  background: var(--bseu-surface);
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background-color 0.15s ease, transform 0.15s ease;
+}
+
+.directory-item:hover,
+.directory-item.is-hovered {
+  background: var(--bseu-white);
+  border-color: var(--bseu-bordo-border);
+}
+
+.directory-item.is-selected {
+  background: var(--bseu-bordo-soft);
+  border-color: var(--bseu-bordo);
+}
+
+.directory-block-tag {
+  flex-shrink: 0;
+  min-width: 68px;
+  padding: 4px 7px;
+  border-radius: 7px;
+  background: var(--bseu-bordo);
+  color: var(--bseu-white);
+  font-size: 10px;
+  font-weight: 800;
+  text-align: center;
+  letter-spacing: 0.04em;
+}
+
+.directory-block-tag.is-admin {
+  background: var(--bseu-navy);
+}
+
+.directory-item-body {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  flex: 1;
+}
+
+.directory-item-name {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--bseu-navy);
+  line-height: 1.25;
+}
+
+.directory-item-meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  color: var(--bseu-muted);
+}
+
+.directory-item-meta.is-pilot {
+  color: var(--bseu-bordo);
+  font-weight: 700;
+}
+
+.directory-chevron {
+  color: var(--bseu-muted);
+  flex-shrink: 0;
+}
+
+.directory-empty {
+  padding: 20px 10px;
+  text-align: center;
+  font-size: 13px;
+  color: var(--bseu-muted);
+}
+
+/* ============================================================================
+   3D Floating Faculty Pins
+   ============================================================================ */
+.campus-pin {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  user-select: none;
+  transform: translateY(-100%);
+  transition: transform 0.18s ease, opacity 0.2s ease;
+}
+
+.campus-pin.is-dimmed {
+  opacity: 0.45;
+}
+
+.campus-pin.is-hovered,
+.campus-pin.is-selected {
+  opacity: 1;
+  transform: translateY(-108%) scale(1.06);
+}
+
+.campus-pin-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px 4px 5px;
+  border-radius: 999px;
+  border: 1.5px solid rgba(15, 30, 58, 0.22);
+  background: rgba(255, 255, 255, 0.96);
+  color: var(--bseu-navy);
+  font-family: var(--font-body);
+  font-size: 11.5px;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(15, 30, 58, 0.22);
+  transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease,
+    box-shadow 0.16s ease;
+}
+
+.campus-pin.is-hovered .campus-pin-btn {
+  border-color: var(--bseu-bordo);
+  box-shadow: 0 10px 24px rgba(122, 22, 40, 0.3);
+}
+
+.campus-pin.is-selected .campus-pin-btn {
+  background: var(--bseu-bordo);
+  border-color: var(--bseu-white);
+  color: var(--bseu-white);
+  box-shadow: 0 10px 26px rgba(122, 22, 40, 0.42);
+}
+
+.campus-pin-badge {
+  padding: 2px 6px;
+  border-radius: 999px;
+  background: var(--bseu-bordo);
+  color: var(--bseu-white);
+  font-size: 9.5px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+
+.campus-pin.is-admin .campus-pin-badge {
+  background: var(--bseu-navy);
+}
+
+.campus-pin.is-selected .campus-pin-badge {
+  background: var(--bseu-white);
+  color: var(--bseu-bordo);
+}
+
+.campus-pin-title {
+  letter-spacing: -0.01em;
+}
+
+.campus-pin-count {
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: var(--bseu-bordo-soft);
+  color: var(--bseu-bordo);
+  font-size: 9.5px;
+  font-weight: 800;
+}
+
+.campus-pin.is-selected .campus-pin-count {
+  background: rgba(255, 255, 255, 0.2);
+  color: var(--bseu-white);
+}
+
+.campus-pin-stem {
+  width: 2px;
+  height: 16px;
+  background: linear-gradient(to bottom, var(--bseu-navy), var(--bseu-bordo));
+  opacity: 0.82;
+}
+
+.campus-pin-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--bseu-bordo);
+  border: 2px solid var(--bseu-white);
+  box-shadow: 0 2px 6px rgba(15, 30, 58, 0.35);
+}
+
+.campus-pin.is-admin .campus-pin-dot {
+  background: var(--bseu-navy);
+}
+
+/* ============================================================================
+   Hover Callout Pill
+   ============================================================================ */
+.hover-callout {
+  position: fixed;
+  bottom: 92px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 25;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: var(--glass-navy);
+  color: var(--bseu-white);
+  font-size: 12.5px;
+  box-shadow: var(--shadow-soft);
+  pointer-events: none;
+  max-width: calc(100vw - 32px);
+}
+
+.hover-callout-badge {
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--bseu-bordo);
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+
+.hover-callout-badge.is-admin {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.hover-callout-name {
+  font-weight: 700;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.hover-callout-action {
+  color: #cdd8ec;
+  font-size: 11.5px;
+  white-space: nowrap;
+}
+
+/* ============================================================================
+   Bottom Floating Camera Toolbar
+   ============================================================================ */
+.camera-toolbar-wrap {
+  position: fixed;
+  bottom: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 30;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  max-width: calc(100vw - 24px);
+  pointer-events: none;
+}
+
+.camera-toolbar {
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 8px 6px 12px;
+  background: var(--glass-bg);
+  backdrop-filter: blur(16px);
+  border: 1px solid var(--bseu-navy-border);
+  border-radius: 999px;
+  box-shadow: var(--shadow-soft);
+  overflow-x: auto;
+  max-width: 100%;
+}
+
+.camera-toolbar-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--bseu-muted);
+  white-space: nowrap;
+}
+
+.camera-preset-group {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.camera-preset-btn {
+  padding: 6px 11px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--bseu-navy);
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.camera-preset-btn:hover {
+  background: var(--bseu-navy-soft);
+}
+
+.camera-preset-btn.is-active {
+  background: var(--bseu-bordo);
+  color: var(--bseu-white);
+}
+
+.toolbar-divider {
+  width: 1px;
+  height: 22px;
+  background: var(--bseu-navy-border);
+  flex-shrink: 0;
+}
+
+.toolbar-toggles {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.toolbar-icon-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 10px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  background: var(--bseu-surface);
+  color: var(--bseu-navy);
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.toolbar-icon-btn:hover {
+  border-color: var(--bseu-navy-border);
+  background: var(--bseu-navy-soft);
+}
+
+.toolbar-icon-btn.is-active {
+  background: var(--bseu-navy);
+  color: var(--bseu-white);
+}
+
+.controls-hint {
+  margin: 0;
+  padding: 3px 12px;
+  border-radius: 999px;
+  background: rgba(15, 30, 58, 0.72);
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 11px;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+}
+
+.controls-hint strong {
+  color: #ffffff;
+  font-weight: 600;
+}
+
+@media (max-width: 960px) {
+  .global-search-trigger-label,
+  .global-search-kbd {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .hud-header {
+    top: 10px;
+    left: 10px;
+    right: 10px;
+  }
+
+  .brand-title {
+    font-size: 13px;
+  }
+
+  .stage-pill,
+  .controls-hint,
+  .hover-callout-action {
+    display: none;
+  }
+
+  .directory-toggle-btn span:not(.directory-count) {
+    display: none;
+  }
+}

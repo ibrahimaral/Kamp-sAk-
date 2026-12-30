@@ -1,0 +1,2536 @@
+[
+  {
+    "category": "idari",
+    "controls": "Yanlış bildirim yapılması durumunda kontrollerin yapılması.",
+    "docNo": "DİS-039",
+    "file": "136039.pdf",
+    "owner": "Strateji Geliştirme Dairesi Başkanlığı",
+    "publishDate": "10.10.2017/48",
+    "purpose": "Bu süreç akışının amacı, Aile yardım bildirimi kapsamında yürütülen faaliyetler için her bir adımın sorumlusunu ve çıktısını da içeren standart bir yöntem belirlemektir.",
+    "revision": "08.11.2018 / 01",
+    "risks": "Talep sahibinin yanlış bildirim vermesi.",
+    "scope": "Bu süreç akışı Aile yardım bildirimi kapsamında tüm faaliyetleri kapsar.",
+    "steps": [
+      {
+        "actor": "Talep Sahibi",
+        "document": "E-Devlet",
+        "id": "step-1",
+        "text": "Personel aile yardım bildirimine ilişkin E-Devlet üzerinden gerekli belgeler ile birlikte tahakkuk birimine gönderir.",
+        "type": "start"
+      },
+      {
+        "actor": "Tahakkuk İşlemleri Görevlisi",
+        "document": "KBS",
+        "id": "step-2",
+        "text": "KBS üzerinden gelen evrak kontrol edilir.",
+        "type": "process"
+      },
+      {
+        "actor": "Tahakkuk İşlemleri Görevlisi",
+        "continueBranch": "yes",
+        "document": "KBS",
+        "id": "step-3",
+        "noAction": "İlgiliye bilgi verilir.",
+        "text": "Uygun Mu?",
+        "type": "decision",
+        "yesAction": "Süreç bir sonraki adımdan devam eder."
+      },
+      {
+        "actor": "Tahakkuk İşlemleri Görevlisi",
+        "document": "KBS",
+        "id": "step-4",
+        "text": "Aile yardım bildirimi onaylanıp onaylanmayacağı kontrol edilir.",
+        "type": "process"
+      },
+      {
+        "actor": "Tahakkuk İşlemleri Görevlisi",
+        "continueBranch": "yes",
+        "document": "KBS",
+        "id": "step-5",
+        "noAction": "İlgiliye bilgi verilir.",
+        "text": "Uygun Mu?",
+        "type": "decision",
+        "yesAction": "Süreç bir sonraki adımdan devam eder."
+      },
+      {
+        "actor": "Tahakkuk İşlemleri Görevlisi",
+        "document": "KBS",
+        "id": "step-6",
+        "text": "KBS üzerinden kontrol edilen evrak uygunsa onay verilip maaşa eklenir.",
+        "type": "process"
+      },
+      {
+        "actor": "Tahakkuk İşlemleri Görevlisi",
+        "document": "Ödeme Emri Belgesi",
+        "id": "step-7",
+        "text": "Ödeme emri belgesi hazırlanır. Gerçekleştirme görevlisi ve harcama yetkilisince imzalandıktan sonra muhasebe birimine teslim edilir.",
+        "type": "end"
+      }
+    ],
+    "title": "AİLE ve ÇOCUK YARDIMI BİLDİRİMİ İŞ AKIŞ SÜRECİ"
+  },
+  {
+    "category": "ogrenci",
+    "controls": "Öğrenci belgesi, not durum belgesinin OBS'den kontrol edilmesi.",
+    "docNo": "DİS-042",
+    "file": "144244.pdf",
+    "owner": "Dekanlık/Müdürlük/Birim Öğrenci İşleri Görevlisi/Öğrenci",
+    "publishDate": "17.10.2018/73",
+    "purpose": "Bu akış sürecinin amacı, öğrenci belgesi, not durum belgesi işlemleri kapsamında yürütülen faaliyetler için her bir adımın sorumlusunu ve çıktısını da içeren standart bir yöntem belirlemektir.",
+    "revision": "00",
+    "risks": "Öğrenci bilgileri ve/veya notların OBS'ye yanlış girilmesi",
+    "scope": "Bu akış süreci, öğrenci belgesi, not durum belgesi işlemleri kapsamında yürütülen tüm faaliyetleri kapsar.",
+    "steps": [
+      {
+        "actor": "Dekanlık/Müdürlük/Öğrenci İşleri Birimi",
+        "document": "OBS/Evrak",
+        "id": "step-1",
+        "text": "Öğrenci dilekçe ile akademik birim öğrenci işlerine başvurur. (Öğrenci belgesi e-devlet üzerinden de alınabilir)",
+        "type": "start"
+      },
+      {
+        "actor": "Dekanlık/Müdürlük/Öğrenci İşleri Birimi",
+        "document": "OBS/Evrak",
+        "id": "step-2",
+        "text": "İlgili görevli OBS'den belgelerin çıktılarını alır. Birim amirinin imzasına sunulur.",
+        "type": "process"
+      },
+      {
+        "actor": "Öğrenci İşleri Birimi/Öğrenci",
+        "document": "OBS/Evrak",
+        "id": "step-3",
+        "text": "Onaylanan belge/belgeler öğrenciye teslim edilir.",
+        "type": "end"
+      }
+    ],
+    "title": "AKADEMİK BİRİMLER ÖĞRENCİ BELGESİ/NOT DURUM BELGESİ İŞ AKIŞ SÜRECİ"
+  },
+  {
+    "category": "ogrenci",
+    "controls": "Akademik takvim ve uygulama takvimi üzerinden kontrol edilmesi",
+    "docNo": "DİS-043",
+    "file": "144246.pdf",
+    "owner": "Dekanlık/Müdürlük/Birim Öğrenci İşleri Görevlisi/Öğrenci",
+    "publishDate": "17.10.2018/73",
+    "purpose": "Bu akış sürecinin amacı, sınav işlemleri kapsamında yürütülen faaliyetler için her bir adımın sorumlusunu ve çıktısını da içeren standart bir yöntem belirlemektir.",
+    "revision": "00",
+    "risks": "Web sayfasındaki aksaklıklar, ilanların aksaması",
+    "scope": "Bu akış süreci, sınav işlemleri kapsamında yürütülen tüm faaliyetleri kapsar.",
+    "steps": [
+      {
+        "actor": "Rektörlük ÖİDB",
+        "document": "OBS",
+        "id": "step-1",
+        "text": "Ara sınav, final ve bütünleme sınavları akademik takvime ve uygulama takvimine göre gün ve saatleri belirlenir.",
+        "type": "start"
+      },
+      {
+        "actor": "Dekanlık/Müdürlük/Birim Öğrenci İşleri/Öğrenci",
+        "document": "EBYS/Evrak",
+        "id": "step-2",
+        "text": "Sınav programları ilgili birim tarafından 15 gün önce belirlenip web sayfasında yayınlanır. Sınav görevleri dersin yürütücüsü ve gözetmenine bildirilir, sınav hazırlıkları yapılır.",
+        "type": "process"
+      },
+      {
+        "actor": "Dekanlık/Müdürlük/Öğrenci",
+        "document": "Evrak",
+        "id": "step-3",
+        "text": "Sınav programına göre sınavlar yapılır.",
+        "type": "end"
+      }
+    ],
+    "title": "AKADEMİK BİRİMLER SINAV PROGRAMLARININ HAZIRLANMASI İŞ AKIŞ SÜRECİ"
+  },
+  {
+    "category": "ogrenci",
+    "controls": "Yönerge.",
+    "docNo": "DİS-044",
+    "file": "144247.pdf",
+    "owner": "Birim Görevlisi",
+    "publishDate": "17.10.2018/73",
+    "purpose": "Bu süreç akışının amacı, kısmi zamanlı öğrenci çalıştırma işlemleri kapsamında yürütülen faaliyetler için her bir adımın sorumlusunu ve çıktısını da içeren standart bir yöntem belirlemektir.",
+    "revision": "00",
+    "risks": "Yanlış beyan, yanıltıcı belge sunulması.",
+    "scope": "Bu süreç akışı, kısmi zamanlı öğrenci çalıştırma işlemleri kapsamında yürütülen tüm faaliyetleri kapsar.",
+    "steps": [
+      {
+        "actor": "Birim Görevlisi",
+        "document": "EBYS",
+        "id": "step-1",
+        "text": "SKSDB'dan Kısmi Zamanlı olarak çalışacak öğrenci başvurularını ve kontenjanlarını bildiren yazı gelir.",
+        "type": "start"
+      },
+      {
+        "actor": "Bölüm Başkanlığı/Dekanlık/Müdürlük",
+        "document": "EBYS",
+        "id": "step-2",
+        "text": "Birimlerde oluşturulan Burs Komisyonuna gelen yazı bildirilir.",
+        "type": "process"
+      },
+      {
+        "actor": "Komisyon",
+        "document": "Evrak",
+        "id": "step-3",
+        "text": "Başvuru yapan öğrencilerin evrakları toplanır.",
+        "type": "process"
+      },
+      {
+        "actor": "Komisyon",
+        "document": "Evrak",
+        "id": "step-4",
+        "text": "Fakülte/Yüksekokul Burs Komisyonu tarafından değerlendirilir. Başvurusu kabul edilen öğrenciler SKSDB'a bildirilir. İşe başlama girişini SKSDB yapar. Öğrencilerin aylık puantaj listesi SKSDB'a gönderilir.",
+        "type": "end"
+      }
+    ],
+    "title": "AKADEMİK BİRİMLER KISMİ ZAMANLI ÖĞRENCİ ÇALIŞTIRMA İŞLEMLERİ İŞ AKIŞ SÜRECİ"
+  },
+  {
+    "category": "ogrenci",
+    "controls": "Seçim Takvimi ve Bilecik Şeyh Edebali Üniversitesi Öğrenci Konseyi Yönergesi",
+    "docNo": "DİS-045",
+    "file": "144248.pdf",
+    "owner": "Dekanlık/Müdürlük, Seçim Kurulu, Sandık Kurulu, Öğrenci.",
+    "publishDate": "17.10.2018/73",
+    "purpose": "Bu süreç akışının amacı, öğrenci temsilciliği ve konsey seçim işlemleri kapsamında yürütülen faaliyetler için her bir adımın sorumlusunu ve çıktısını da içeren standart bir yöntem belirlemektir.",
+    "revision": "00",
+    "risks": "Yanlış beyan, yanıltıcı belge.",
+    "scope": "Bu süreç akışı, öğrenci temsilciliği ve konsey seçim işlemleri kapsamında yürütülen tüm faaliyetleri kapsar.",
+    "steps": [
+      {
+        "actor": "SKSDB",
+        "document": "EBYS",
+        "id": "step-1",
+        "text": "Rektörlük SKSDB tarafından seçim takvimini içeren ilgili yazı birimlere gelir.",
+        "type": "start"
+      },
+      {
+        "actor": "Dekanlık/Müdürlük/Seçim Kurulu",
+        "document": "EBYS",
+        "id": "step-2",
+        "text": "Seçim Takvimine uygun olarak seçim kurulu, seçim kurulunca da sandık kurulu belirlenir ve ilgili kurullar hazırlıkları yapar.",
+        "type": "process"
+      },
+      {
+        "actor": "Dekanlık/Müdürlük/SKSDB/Öğrenci",
+        "document": "EBYS/Evrak",
+        "id": "step-3",
+        "text": "Seçim yapılır. Bölüm temsilcileri arasında Fakülte/Müdürlük temsilcisi adayları belirlenir. Belirlenen adaylar içerisinden bir aday 2 yıl görev yapmak üzere Fakülte/Müdürlük temsilcisi seçilir. Seçilen temsilci SKSDB'ye bildirilir.",
+        "type": "process"
+      },
+      {
+        "actor": "SKSDB/Öğrenci",
+        "document": "EBYS",
+        "id": "step-4",
+        "text": "Fakülte/Müdürlük temsilcilerinin kendi aralarında Üniversite Temsilcisi belirlenir.",
+        "type": "end"
+      }
+    ],
+    "title": "AKADEMİK BİRİMLER ÖĞRENCİ TEMSİLCİLİĞİ VE KONSEY SEÇİM İŞLEMLERİ İŞ AKIŞ SÜRECİ"
+  },
+  {
+    "category": "ogrenci",
+    "controls": "Yemek Bursu kontenjan ve koşulları web ve panolarda ilan edilir.",
+    "docNo": "DİS-046",
+    "file": "144249.pdf",
+    "owner": "Sağlık Kültür ve Spor Daire Başkanlığı/Dekanlık/Müdürlük/Burs Komisyonu/Birim Öğrenci İşleri Görevlisi/Öğrenci",
+    "publishDate": "17.10.2018/73",
+    "purpose": "Bu akış sürecinin amacı, yemek bursu işlemleri kapsamında yürütülen faaliyetler için her bir adımın sorumlusunu ve çıktısını da içeren standart bir yöntem belirlemektir.",
+    "revision": "00",
+    "risks": "Öğrencilerin başvuru süresini kaçırması, yanlış ve yanıltıcı beyan.",
+    "scope": "Bu akış süreci, yemek bursu işlemleri kapsamında yürütülen tüm faaliyetleri kapsar.",
+    "steps": [
+      {
+        "actor": "Sağlık Kültür ve Spor Daire Başkanlığı",
+        "document": "EBYS/RY",
+        "id": "step-1",
+        "text": "Sağlık Kültür ve Spor Daire Başkanlığı tarafından yazı ile akademik birimlere ayrılan Yemek Bursu kontenjanı ve koşulları bildirilir.",
+        "type": "start"
+      },
+      {
+        "actor": "Birim Öğrenci İşleri Görevlisi",
+        "document": "WEB",
+        "id": "step-2",
+        "text": "Yemek Bursu kontenjan ve koşulları ilan edilir.",
+        "type": "process"
+      },
+      {
+        "actor": "Dekanlık/Müdürlük/Burs Komisyonu/Öğrenci",
+        "document": "Evrak",
+        "id": "step-3",
+        "text": "Öğrenciler Akademik Birimlerine başvuruda bulunur. Başvuran öğrenciler Akademik Birim Burs Komisyonu tarafından değerlendirilir.",
+        "type": "process"
+      },
+      {
+        "actor": "Dekanlık/Müdürlük",
+        "document": "EBYS",
+        "id": "step-4",
+        "text": "Komisyon tarafından seçilen öğrenciler Sağlık Kültür ve Spor Daire Başkanlığına bildirilir.",
+        "type": "end"
+      }
+    ],
+    "title": "AKADEMİK BİRİMLER YEMEK BURSU İŞLEMLERİ İŞ AKIŞ SÜRECİ"
+  },
+  {
+    "category": "ogrenci",
+    "controls": "Yükseköğretim Kurumları Öğrenci Disiplin Yönetmeliği",
+    "docNo": "DİS-047",
+    "file": "144250.pdf",
+    "owner": "Dekanlık/Müdürlük/Soruşturmacı/Öğrenci",
+    "publishDate": "17.10.2018/73",
+    "purpose": "Bu süreç akışının amacı, öğrenci disiplin soruşturması işlemleri kapsamında yürütülen faaliyetler için her bir adımın sorumlusunu ve çıktısını da içeren standart bir yöntem belirlemektir.",
+    "revision": "00",
+    "risks": "Evrak eksikliği, yanlış ve yanıltıcı beyan, mevzuata uygun hareket etmemek.",
+    "scope": "Bu süreç akışı, öğrenci disiplin soruşturması işlemleri kapsamında yürütülen tüm faaliyetleri kapsar.",
+    "steps": [
+      {
+        "actor": "Dekanlık / Müdürlük",
+        "document": "EBYS",
+        "id": "step-1",
+        "text": "Disiplin soruşturmasını gerektiren dilekçenin ya da yazının birime gelmesi.",
+        "type": "start"
+      },
+      {
+        "actor": "Dekanlık/Müdürlük/Soruşturmacı",
+        "document": "EBYS",
+        "id": "step-2",
+        "text": "Dekan/Müdür tarafından belirlenen soruşturmacıya görevlendirme yazılarak bildirilir. Soruşturmacı on beş gün içinde sonuçlandıramazsa ek süre talebinde bulunur. Disiplin Kurulunda görüşülür ve ek sürenin verildiği soruşturmacıya bildirilir. Soruşturmacı raporu Disiplin Kurulunda görüşülür.",
+        "type": "process"
+      },
+      {
+        "actor": "Dekanlık/Müdürlük/ÖİDB",
+        "continueBranch": "yes",
+        "document": "Evrak",
+        "id": "step-3",
+        "noAction": "Öğrenciye yazı ile ceza almadığı bildirilir.",
+        "text": "Öğrenciye ceza verildi mi? (Uygun mu?)",
+        "type": "decision",
+        "yesAction": "Süreç bir sonraki adımdan devam eder."
+      },
+      {
+        "actor": "Dekanlık/Müdürlük/ÖİDB",
+        "document": "EBYS",
+        "id": "step-4",
+        "text": "Alınan Disiplin Kurulu Kararı ÖİDB'ye bildirilir. ÖİDB otomasyondan cezayı işler. Öğrenciye yazı ile verilen ceza bildirilir.",
+        "type": "end"
+      }
+    ],
+    "title": "AKADEMİK BİRİMLER ÖĞRENCİ DİSİPLİN SORUŞTURMASI İŞLEMLERİ İŞ AKIŞ SÜRECİ"
+  },
+  {
+    "category": "ogrenci",
+    "controls": "Bilecik Şeyh Edebali Üniversitesi Öğrenci Kulüpleri Yönergesi",
+    "docNo": "DİS-048",
+    "file": "144251.pdf",
+    "owner": "Birim Görevlisi",
+    "publishDate": "17.10.2018/73",
+    "purpose": "Bu süreç akışının amacı, yeni kulüp kurma işlemleri kapsamında yürütülen faaliyetler için her bir adımın sorumlusunu ve çıktısını da içeren standart bir yöntem belirlemektir.",
+    "revision": "00",
+    "risks": "EBYS sisteminde yaşanılacak aksaklıklar.",
+    "scope": "Bu süreç akışı, yeni kulüp kurma işlemleri kapsamında yürütülen tüm faaliyetleri kapsar.",
+    "steps": [
+      {
+        "actor": "Öğretim Elemanı/Öğrenci",
+        "document": "EVRAK",
+        "id": "step-1",
+        "text": "Yönergede belirtilen tarihlerde, kurucu üyeler form dilekçe ve hazırladıkları kulüp tüzüğü ile kulüp danışmanına başvurur.",
+        "type": "start"
+      },
+      {
+        "actor": "Öğretim Elemanı",
+        "document": "EBYS",
+        "id": "step-2",
+        "text": "Danışman dilekçe ile Dekanlığa/Müdürlüğe başvurur.",
+        "type": "process"
+      },
+      {
+        "actor": "Dekanlık/Müdürlük",
+        "document": "EBYS",
+        "id": "step-3",
+        "text": "Fakülte/Yüksekokul tarafından alınan talep dilekçeleri Sağlık Kültür ve Spor Daire Başkanlığına bildirilir.",
+        "type": "end"
+      }
+    ],
+    "title": "AKADEMİK BİRİMLER YENİ KULÜP KURMA İŞLEMLERİ İŞ AKIŞ SÜRECİ"
+  },
+  {
+    "category": "akademik",
+    "controls": "YÖK Yönetmelik ve Yönergeleri.",
+    "docNo": "DİS-049",
+    "file": "144252.pdf",
+    "owner": "Birim Görevlisi",
+    "publishDate": "17.10.2018/73",
+    "purpose": "Bu süreç akışının amacı, yeni bölüm açılması işlemleri kapsamında yürütülen faaliyetler için her bir adımın sorumlusunu ve çıktısını da içeren standart bir yöntem belirlemektir.",
+    "revision": "00",
+    "risks": "EBYS sisteminde yaşanılacak aksaklıklar.",
+    "scope": "Bu süreç akışı, yeni bölüm açılması işlemleri kapsamında yürütülen tüm faaliyetleri kapsar.",
+    "steps": [
+      {
+        "actor": "Öğretim Elemanı",
+        "document": "EBYS",
+        "id": "step-1",
+        "text": "Yeni açılacak Bölüm önerisi için Öğretim Elemanı dilekçe ile Dekanlığa/Müdürlüğe başvurur.",
+        "type": "start"
+      },
+      {
+        "actor": "Dekanlık / Müdürlük",
+        "document": "EBYS",
+        "id": "step-2",
+        "text": "Yeni bölüm açılması için Öğretim Elemanının vermiş olduğu dosya Birim Kurulunca incelenir.",
+        "type": "process"
+      },
+      {
+        "actor": "Dekanlık / Müdürlük",
+        "continueBranch": "yes",
+        "document": "EBYS",
+        "id": "step-3",
+        "noAction": "Ret gerekçesi Öğretim Elemanına bildirilir.",
+        "text": "Birim Kurulunca yeni bölüm açılması uygun görüldü mü? (Uygun mu?)",
+        "type": "decision",
+        "yesAction": "Süreç bir sonraki adımdan devam eder."
+      },
+      {
+        "actor": "Dekanlık / Müdürlük",
+        "document": "EBYS",
+        "id": "step-4",
+        "text": "Yeni Bölümle ilgili hazırlanan dosya Birim Kurul Kararı ile birlikte Senatoya sunulmak üzere ÖİDB'na gönderilir.",
+        "type": "end"
+      }
+    ],
+    "title": "AKADEMİK BİRİMLER YENİ BÖLÜM AÇILMASI İŞLEMLERİ İŞ AKIŞ SÜRECİ"
+  },
+  {
+    "category": "ogrenci",
+    "controls": "Eğitim-Öğretim ve Sınav Yönetmelikleri",
+    "docNo": "DİS-050",
+    "file": "144253.pdf",
+    "owner": "Dekanlık/Müdürlük/Yönetim Kurulu/Öğretim Elemanı/Öğrenci İşleri Birim Sorumlusu/Öğrenci",
+    "publishDate": "17.10.2018/73",
+    "purpose": "Bu süreç akışının amacı, sınavlara itiraz işlemleri kapsamında yürütülen faaliyetlerin her bir aşaması için standart bir yöntem belirlemek.",
+    "revision": "00",
+    "risks": "EBYS ve OBS'de yaşanabilecek aksaklıklar, mevzuatta belirtilen süre şartlarına uymama.",
+    "scope": "Bu süreç akışı, sınavlara itiraz işlemleri kapsamında yürütülen tüm faaliyetleri kapsar.",
+    "steps": [
+      {
+        "actor": "Yıllık İzin Talep Eden Personel",
+        "document": "OBS",
+        "id": "step-1",
+        "text": "Öğretim Elemanı tarafından sınav notlarının Sisteme girilmesi ve ilan edilmesi.",
+        "type": "start"
+      },
+      {
+        "actor": "Personel İşleri Birim Görevlisi",
+        "document": "EVRAK",
+        "id": "step-2",
+        "text": "Sınav sonuçlarının ilan edilmesinden başlayarak 5 (beş) iş günü içinde Bölüm Başkanlığı'na/Birim öğrenci işlerine itiraz dilekçesi verilir.",
+        "type": "process"
+      },
+      {
+        "actor": "Dekanlık/Müdürlük",
+        "document": "EBYS",
+        "id": "step-3",
+        "text": "Dilekçe, öğretim elemanına sevk edilir.",
+        "type": "process"
+      },
+      {
+        "actor": "Öğretim Elemanı",
+        "continueBranch": "yes",
+        "document": "EBYS",
+        "id": "step-4",
+        "noAction": "Sonuç öğrenciye bildirilmek üzere Bölüm Başkanlığına/Öğrenci İşleri Birimine iletilir.",
+        "text": "İlgili öğretim elemanı tarafından incelenir. Maddi hata var mı?",
+        "type": "decision",
+        "yesAction": "Süreç bir sonraki adımdan devam eder."
+      },
+      {
+        "actor": "Yönetim Kurulu/Dekanlık/Müdürlük",
+        "document": "OBS",
+        "id": "step-5",
+        "text": "Birim Yönetim Kurulu Kararı alır, sonucu ÖİDB'na bildirilir.",
+        "type": "end"
+      }
+    ],
+    "title": "AKADEMİK BİRİMLER SINAVLARA İTİRAZ İŞ AKIŞ SÜRECİ"
+  },
+  {
+    "category": "ogrenci",
+    "controls": "Eğitim-Öğretim ve Sınav Yönetmelikleri, Haklı ve Geçerli Nedenler Yönergesi.",
+    "docNo": "DİS-051",
+    "file": "144254.pdf",
+    "owner": "Dekanlık/Müdürlük/Birim Öğrenci İşleri Görevlisi/Öğrenci İşleri Birim Sorumlusu/Öğrenci",
+    "publishDate": "17.10.2018/73",
+    "purpose": "Bu süreç akışının amacı, Mazeret Dilekçesi kabulü ve Mazeret Sınavı işlemlerinin Bilecik Şeyh Edebali Üniversitesi Eğitim Öğretim Sınav Yönetmeliği kapsamında yapılmasıdır.",
+    "revision": "00",
+    "risks": "EBYS ve OBS'de yaşanabilecek aksaklıklar",
+    "scope": "Bu süreç akışı, Mazeret Dilekçesi kabulü ve Mazeret Sınavı işlemleri kapsamında yürütülen tüm faaliyetleri kapsar.",
+    "steps": [
+      {
+        "actor": "Öğrenci",
+        "document": "EVRAK",
+        "id": "step-1",
+        "text": "Öğrenci sınav haftasında sağlık kuruluşundan almış olduğu başvuru tarihi ve saatinin belirtildiği belge ile 5 (beş) iş günü içerisinde ilgili birime mazeret dilekçesi verir.",
+        "type": "start"
+      },
+      {
+        "actor": "Dekanlık/Müdürlük/Öğrenci İşleri Birim Görevlisi",
+        "document": "EBYS",
+        "id": "step-2",
+        "text": "Birime gelen bütün dilekçe ve ekleri kontrol edilir. Mazeret sınavına girecek öğrenci listesi Birim Yönetim Kurulunda görüşülmesi için üst yazı ile Dekanlığa/Müdürlüğe gönderilir.",
+        "type": "process"
+      },
+      {
+        "actor": "Birim Yönetim Kurulu",
+        "continueBranch": "yes",
+        "document": "EVRAK",
+        "id": "step-3",
+        "noAction": "Öğrenciye mazeret sınavı hakkı tanınmaz.",
+        "text": "Birim Yönetim Kurulunda öğrencilerin mazeret dilekçeleri görüşülür. Yönetim Kurulu Kararı alınır. Uygun mu?",
+        "type": "decision",
+        "yesAction": "Süreç bir sonraki adımdan devam eder."
+      },
+      {
+        "actor": "Bölüm Sekreterliği/Öğrenci İşleri Birim Görevlisi",
+        "document": "OBS",
+        "id": "step-4",
+        "text": "Öğrenci Bilgi Sisteminden öğrencilere mazeret sınavı hakkı tanımlanır.",
+        "type": "process"
+      },
+      {
+        "actor": "Öğretim Elemanı/Öğrenci",
+        "document": "",
+        "id": "step-5",
+        "text": "Öğrenci mazeret sınav haftasında sınava girer.",
+        "type": "end"
+      }
+    ],
+    "title": "AKADEMİK BİRİMLER MAZERET SINAV DİLEKÇE İŞ AKIŞ SÜRECİ"
+  },
+  {
+    "category": "ogrenci",
+    "controls": "Akademik birimlerden gelen YKK'nın sistem üzerinden kontrol edilmesi.",
+    "docNo": "DİS-053",
+    "file": "144256.pdf",
+    "owner": "Dekanlık/Müdürlük/Birim Öğrenci İşleri Görevlisi/Öğrenci İşleri Birim Sorumlusu/Öğrenci",
+    "publishDate": "17.10.2018/73",
+    "purpose": "Bu akış sürecinin amacı, ilişik kesme işlemleri kapsamında yürütülen faaliyetler için her bir adımın sorumlusunu ve çıktısını da içeren standart bir yöntem belirlemektir.",
+    "revision": "00",
+    "risks": "İlişiği kesilecek öğrencilerin YKK'nın veya ilişik kesme bilgilerinin OBS'ye yanlış girilmesi",
+    "scope": "Bu akış süreci, ilişik kesme işlemleri kapsamında yürütülen tüm faaliyetleri kapsar.",
+    "steps": [
+      {
+        "actor": "Öğrenci/İlgili Üniversite/Dekanlık/Müdürlük",
+        "document": "Dilekçe/RY/YKK",
+        "id": "step-1",
+        "text": "İlgili Üniversite tarafından dosyası istenerek Yatay Geçiş ile Giden, Vefat Eden, Yükseköğretim Kurumundan Çıkarma Cezası Alan, dilekçe ile kendi isteğiyle ilişik kesilmesini talep eden, azami süresini dolduran ile ÇAP veya Yandal'dan başarılı olamayan öğrencilerin ilişik kesme kararlarının alınması.",
+        "type": "start"
+      },
+      {
+        "actor": "Dekanlık/Müdürlük/Birim Öğrenci İşleri Görevlisi",
+        "document": "OBS/EBYS",
+        "id": "step-2",
+        "text": "OBS üzerinden ilişik kesme işleminin yapılması ve İlişiği Kesilmiş Öğrenciler Raporunun YKK kararının ekine konularak rektörlüğe resmi yazıyla gönderilmesi ve ilgili Üniversiteye öğrencinin dosyasının gönderilmesi.",
+        "type": "process"
+      },
+      {
+        "actor": "Birim Öğrenci İşleri Görevlisi/Öğrenci İşleri Birim Sorumlusu/Öğrenci",
+        "continueBranch": "yes",
+        "document": "Evrak",
+        "id": "step-3",
+        "noAction": "Hata/eksiklik ilgili birime resmi yazı ile bildirilir.",
+        "text": "Yatay Geçiş ile Giden, Vefat Eden, Yükseköğretim Kurumundan Çıkarma Cezası Alan, kendi isteğiyle ilişiği kesilen, azami süresini dolduran ile ÇAP veya Yandal'dan başarılı olamadığı için ilişiği kesilen öğrencilerin ilişik kesme kararlarının OBS üzerinden kontrolü. Hata/Eksiklik var mı?",
+        "type": "decision",
+        "yesAction": "Süreç bir sonraki adımdan devam eder."
+      },
+      {
+        "actor": "Birim Öğrenci İşleri Görevlisi/Öğrenci İşleri Birim Sorumlusu/Öğrenci",
+        "document": "OBS/EBYS/RY",
+        "id": "step-4",
+        "text": "İlişik kesme işlemini tamamlayan öğrenciye lise diplomasından bir fotokopi alınarak üzerine tarih, ad-soyad ve \"Aslını aldım\" yazdırılıp, imzalatılarak lise diplomasının aslının öğrenciye teslim edilmesi.",
+        "type": "end"
+      }
+    ],
+    "title": "AKADEMİK BİRİMLER İLİŞİK KESME İŞLEMLERİ İŞ AKIŞ SÜRECİ"
+  },
+  {
+    "category": "ogrenci",
+    "controls": "Ders programı kontrol raporlarının incelenmesi ve eksikliklerin giderilmesi, kayıt yenileme süreci ile ilgili duyuru yayınlamak, kayıt yenileme sürecinden önce OBS'de gerekli testlerin yapılması.",
+    "docNo": "DİS-054",
+    "file": "144257.pdf",
+    "owner": "Dekanlık/Müdürlük/Öğrenci İşleri Şube Müdürü/Akademik Danışman/Birim Öğrenci İşleri Görevlisi/Otomasyon Sorumlusu/Öğrenci",
+    "publishDate": "17.10.2018/73",
+    "purpose": "Bu akış sürecinin amacı, kayıt yenileme işlemleri kapsamında yürütülen faaliyetler için her bir adımın sorumlusunu ve çıktısını da içeren standart bir yöntem belirlemektir.",
+    "revision": "00",
+    "risks": "Ders programlarındaki aksaklıklar, öğrencilerin zamanında ders seçmemesi, OBS'den kaynaklanan aksaklıklar",
+    "scope": "Bu akış süreci, kayıt yenileme işlemleri kapsamında yürütülen tüm faaliyetleri kapsar.",
+    "steps": [
+      {
+        "actor": "Birim Öğrenci İşleri Görevlisi",
+        "document": "OBS",
+        "id": "s1",
+        "text": "Kayıt olan öğrencilere akademik danışman atanması",
+        "type": "start"
+      },
+      {
+        "actor": "Birim Öğrenci İşleri Görevlisi",
+        "document": "OBS",
+        "id": "s2",
+        "text": "Ders programı kontrol raporlarının incelenmesi ve eksikliklerin giderilmesi",
+        "type": "process"
+      },
+      {
+        "actor": "Öğrenci İşleri Şube Müdürü/Dekanlık/Müdürlük",
+        "document": "WEB",
+        "id": "s3",
+        "text": "Kayıt yenileme süreci ile ilgili duyuru yayınlanması",
+        "type": "process"
+      },
+      {
+        "actor": "Otomasyon Sorumlusu",
+        "document": "OBS",
+        "id": "s4",
+        "text": "Kayıt yenileme sürecinden önce OBS'de gerekli testlerin yapılması.",
+        "type": "process"
+      },
+      {
+        "actor": "Öğrenci/Akademik Danışman",
+        "document": "OBS",
+        "id": "s5",
+        "text": "OBS üzerinden derslerin seçilmesi ve seçilen derslerin akademik form ile kontrol edilmesinden sonra kayıt onayı yapılması",
+        "type": "process"
+      },
+      {
+        "actor": "Öğrenci/Akademik Danışman/Birim Öğrenci İşleri Görevlisi",
+        "document": "OBS",
+        "id": "s6",
+        "text": "Kayıt onayı tamamlandıktan sonra kayıt onay formundan çıktı alınarak öğrenci ve danışman tarafından imzalanması, bir nüsha öğrenciye diğer nüsha arşivlenmek üzere akademik birim öğrenci işleri birimine teslim edilerek öğrenci dosyalarına",
+        "type": "end"
+      }
+    ],
+    "title": "AKADEMİK BİRİMLER KAYIT YENİLEME İŞLEMLERİ İŞ AKIŞ SÜRECİ"
+  },
+  {
+    "category": "ogrenci",
+    "controls": "Yeni Öğrenci Kayıt Süreciyle ilgili işlemlerin (kayıt duyurusu hazırlamak, verilerin OBS'ye aktarılması vb.) ilgili eğitim öğretim yılı başlamadan yapılması.",
+    "docNo": "DİS-055",
+    "file": "144258.pdf",
+    "owner": "Dekanlık/Müdürlük/Birim Öğrenci İşleri Görevlisi/Öğrenci İşleri Birim Sorumlusu/Öğrenci",
+    "publishDate": "17.10.2018/73",
+    "purpose": "Bu akış sürecinin amacı, Yeni Öğrenci Kayıt Süreci kapsamında yürütülen faaliyetler için her bir adımın sorumlusunu ve çıktısını da içeren standart bir yöntem belirlemektir.",
+    "revision": "00",
+    "risks": "EBYS ve OBS'de yaşanabilecek aksaklıklar.",
+    "scope": "Bu akış süreci, Yeni Öğrenci Kayıt Sürecinin hazırlanması kapsamında yürütülen tüm faaliyetleri kapsar.",
+    "steps": [
+      {
+        "actor": "Öğrenci İşleri Birim Sorumlusu",
+        "document": "EBYS/RY",
+        "id": "s1",
+        "text": "Yeni öğrenci kayıtlarında görev alacak personelin belirlenme ve bilgilendirmesine yönelik akademik birimlere gerekli yazışmaların yapılması.",
+        "type": "start"
+      },
+      {
+        "actor": "Öğrenci İşleri Birim Sorumlusu/Dekanlık/Müdürlük",
+        "document": "WEB",
+        "id": "s2",
+        "text": "Yeni kayıt duyurusunun hazırlanarak ilan edilmesi.",
+        "type": "process"
+      },
+      {
+        "actor": "Öğrenci İşleri Birim Sorumlusu/Dekanlık/Müdürlük",
+        "document": "EBYS/RY",
+        "id": "s3",
+        "text": "Yeni kazanan öğrencilerin liste ve zarflarının Akademik Birimlere gönderilmesi.",
+        "type": "process"
+      },
+      {
+        "actor": "Birim Öğrenci İşleri Görevlisi/Öğrenci",
+        "document": "E-DEVLET",
+        "id": "s4",
+        "text": "Kazanan öğrencilerin kayıt tarihleri içerisinde kayıtlarının yapılması (İlan edilen belgelerle şahsen veya e-Devlet)",
+        "type": "process"
+      },
+      {
+        "actor": "Öğrenci İşleri Birim Sorumlusu",
+        "document": "EBYS",
+        "id": "s5",
+        "text": "Kayıt yaptırmayan öğrencilerden kalan boş kontenjanlarla ilgili akademik birimlere yazı yazılması",
+        "type": "process"
+      },
+      {
+        "actor": "Dekanlık/Müdürlük",
+        "document": "EBYS",
+        "id": "s6",
+        "text": "Kayıt olan sayıları ile boş kalan kontenjanların ÖSYM'ye bildirilmesi.",
+        "type": "process"
+      },
+      {
+        "actor": "Dekanlık/Müdürlük",
+        "document": "ÖSYM",
+        "id": "s7",
+        "text": "Kayıt olan sayıları ile boş kalan kontenjanların ÖSYM'ye bildirilmesi.",
+        "type": "end"
+      }
+    ],
+    "title": "AKADEMİK BİRİMLER YENİ ÖĞRENCİ KAYIT İŞLEMLERİ İŞ AKIŞ SÜRECİ"
+  },
+  {
+    "category": "idari",
+    "controls": "4734 Sayılı Kamu İhale Kanunu",
+    "docNo": "DIS-083",
+    "file": "145358.pdf",
+    "owner": "Dekanlık/Müdürlük/Bölüm Başkanlıkları/Harcama Yetkilisi/Gerçekleştirme Görevlisi/Taşınır ve Mali İşler Birim Görevlisi/Strateji Geliştirme Daire Başkanlığı",
+    "publishDate": "23.10.2018/75",
+    "purpose": "Bu sürecin amacı, doğrudan temin usulü ile bakım - onarım hizmetleri kapsamında yürütülen faaliyetlerin her bir aşaması için standart bir yöntem belirlemek.",
+    "revision": "0",
+    "risks": "EBYS/TKYS/MYS'de yaşanabilecek aksaklıklar.",
+    "scope": "Bu süreç akışı, doğrudan temin usulü ile bakım onarım hizmetleri kapsamında yürütülen faaliyetleri kapsar.",
+    "steps": [
+      {
+        "actor": "Dekanlık/Müdürlük/Bölüm Başkanlıkları",
+        "document": "EBYS",
+        "id": "s1",
+        "text": "Dekanlık/Müdürlük veya Bölüm Başkanlıklarından, bakım-onarıma ilişkin taleplerin Taşınır ve Mali İşler Birimine sevk edilmesi",
+        "type": "start"
+      },
+      {
+        "actor": "Taşınır ve Mali İşler Birim Görevlisi",
+        "document": "4734 Sayılı Kamu İhale Kanunu",
+        "id": "s2",
+        "text": "Bakım – onarım işinin doğrudan temin sınırları içinde olup olmadığının araştırılması.",
+        "type": "process"
+      },
+      {
+        "actor": "Taşınır ve Mali İşler Birim Görevlisi",
+        "continueBranch": "no",
+        "document": "4734 Sayılı Kamu İhale Kanunu",
+        "id": "s3",
+        "noAction": "Süreç bir sonraki adımdan devam eder",
+        "text": "Sınırı aşıyor mu?",
+        "type": "decision",
+        "yesAction": "Doğrudan Temin ile değil ihale ya da pazarlık usulü ile yapılması gerekir."
+      },
+      {
+        "actor": "Taşınır Kayıt Yetkilisi",
+        "continueBranch": "no",
+        "document": "EBYS",
+        "id": "s4",
+        "noAction": "Süreç bir sonraki adımdan devam eder",
+        "text": "İlgili bütçe kaleminde yeterli ödenek var mı?",
+        "type": "decision",
+        "yesAction": "Satın alma Harcama Yetkilisi tarafından iptal edilip ilgili birime bildirilebilir, İMDB'dan ya da SGDB'dan ödenek talep edilebilir."
+      },
+      {
+        "actor": "Taşınır ve Mali İşler Birim Görevlisi",
+        "document": "EBYS",
+        "id": "s5",
+        "text": "Dekanlık/Müdürlük makamından Satın Alma Ön İzin Olur Belgesinin alınması",
+        "type": "process"
+      },
+      {
+        "actor": "Taşınır ve Mali İşler Birim Görevlisi",
+        "continueBranch": "yes",
+        "document": "EBYS",
+        "id": "s6",
+        "noAction": "Satın alma iptal edilir",
+        "text": "OLUR'un görüşü uygun mu?",
+        "type": "decision",
+        "yesAction": "Süreç bir sonraki adımdan devam eder"
+      },
+      {
+        "actor": "Taşınır ve Mali İşler Birim Görevlisi",
+        "document": "MYS",
+        "id": "s7",
+        "text": "MYS üzerinden harcama talimatı onay belgesi oluşturulur.",
+        "type": "process"
+      },
+      {
+        "actor": "Gerçekleştirme Görevlisi/Harcama Yetkilisi",
+        "document": "MYS",
+        "id": "s8",
+        "text": "Harcama Talimatı Onay Belgesi'nin Gerçekleştirme Görevlisi ve Harcama Yetkilisi tarafından onaylanması",
+        "type": "process"
+      },
+      {
+        "actor": "Taşınır ve Mali İşler Birim Görevlisi",
+        "document": "4734 Sayılı Kamu İhale Kanunu",
+        "id": "s9",
+        "text": "4734 Sayılı Kamu İhale Kanununun 22. maddesinin d bendi uyarınca ise teklif mektupları hazırlanıp firmalara gönderilir, piyasa araştırma komisyonu teklifleri değerlendirir ve Harcama Yetkilisi onay yazısı alınarak firmaya iletilir; 22. maddesinin b bendi uyarınca ise tek kaynaktan temin edilen mallara ilişkin form düzenlenip Harcama Yetkilisi tarafından imzalanır ve ilgili firmaya 'Sipariş Onay' yazısı gönderilir.",
+        "type": "process"
+      },
+      {
+        "actor": "Yüklenici Firma",
+        "document": "4734 Sayılı Kamu İhale Kanunu",
+        "id": "s10",
+        "text": "Firma tarafından belirtilen süre içerisinde bakım onarımın yerine getirilmesi",
+        "type": "process"
+      },
+      {
+        "actor": "Bakım Onarım Talebinde Bulunan Personel",
+        "document": "4734 Sayılı Kamu İhale Kanunu",
+        "id": "s11",
+        "text": "Bakım-onarım talebinde bulunan personel ön incelemede bulunup 'Hizmet İşleri Kabul Teklif Belgesi' düzenler.",
+        "type": "process"
+      },
+      {
+        "actor": "Muayene Kabul Komisyonu",
+        "document": "4734 Sayılı Kamu İhale Kanunu",
+        "id": "s12",
+        "text": "Muayene Kabul Komisyonunun bakım-onarım hizmetlerini kontrol etmesi.",
+        "type": "process"
+      },
+      {
+        "actor": "Muayene Kabul Komisyonu",
+        "continueBranch": "yes",
+        "document": "4734 Sayılı Kamu İhale Kanunu",
+        "id": "s13",
+        "noAction": "Durum firmaya bildirilir, eksikliklerin giderilmesi istenir.",
+        "text": "Firma hizmeti belirtilen şartlara uygun şekilde yerine getirmiş mi?",
+        "type": "decision",
+        "yesAction": "Süreç bir sonraki adımdan devam eder"
+      },
+      {
+        "actor": "Muayene Kabul Komisyonu",
+        "document": "4734 Sayılı Kamu İhale Kanunu",
+        "id": "s14",
+        "text": "Yüklenici Firma ve Muayene Kabul Komisyonu tarafından Hizmet İşleri Kabul Tutanağı imzalanır.",
+        "type": "process"
+      },
+      {
+        "actor": "Yüklenici Firma",
+        "document": "4734 Sayılı Kamu İhale Kanunu",
+        "id": "s15",
+        "text": "5.000 TL'yi aşan alımlarda Vergi Borcu Sorgusu Belgesi, fatura, yaklaşık maliyet çizelgesi ve hizmet işleri kabul tutanağı belgeleri hazırlanarak MYS üzerinden Ödeme Emri Belgesi oluşturulur.",
+        "type": "process"
+      },
+      {
+        "actor": "Gerçekleştirme Görevlisi/Harcama Yetkilisi",
+        "document": "MYS",
+        "id": "s16",
+        "text": "Hazırlanan belgeler MYS üzerinde oluşturulan Harcama Belgesiyle Ödeme Emri Belgesine ek yapılarak muhasebe birimine gönderilir.",
+        "type": "process"
+      },
+      {
+        "actor": "Muhasebe Birimi",
+        "document": "4734 Sayılı Kamu İhale Kanunu",
+        "id": "s17",
+        "text": "Muhasebe biriminde Ödeme Emri Belgesinde eksiklik ya da hata olup olmadığı kontrol edilir.",
+        "type": "process"
+      },
+      {
+        "actor": "Muhasebe Birimi",
+        "continueBranch": "no",
+        "document": "4734 Sayılı Kamu İhale Kanunu",
+        "id": "s18",
+        "noAction": "Süreç bir sonraki adımdan devam eder",
+        "text": "Eksik ya da hata var mı?",
+        "type": "decision",
+        "yesAction": "Eksik ya da hatalı belgeler yeniden düzenlenir."
+      },
+      {
+        "actor": "Taşınır ve Mali İşler Birim Görevlisi",
+        "document": "4734 Sayılı Kamu İhale Kanunu",
+        "id": "s19",
+        "text": "Muhasebe birimi tarafından onaylanan ödemeye ilişkin evraklar dosyalanır ve süreç tamamlanmış olur.",
+        "type": "end"
+      }
+    ],
+    "title": "AKADEMİK BİRİMLER DOĞRUDAN TEMİN USULÜ İLE BAKIM ONARIM İŞ AKIŞ SÜRECİ"
+  },
+  {
+    "category": "idari",
+    "controls": "4734 Sayılı Kamu İhale Kanunu",
+    "docNo": "DİS-084",
+    "file": "145359.pdf",
+    "owner": "Dekanlık/Müdürlük/Bölüm Başkanlıkları/Harcama Yetkilisi/Gerçekleştirme Görevlisi/Taşınır ve Mali İşler Birim Görevlisi/Strateji Geliştirme Daire Başkanlığı",
+    "publishDate": "23.10.2018/75",
+    "purpose": "Bu sürecin amacı, doğrudan temin usulü ile hizmet alımı kapsamında yürütülen faaliyetlerin her bir aşaması için standart bir yöntem belirlemek.",
+    "revision": "00",
+    "risks": "EBYS/TKYS/MYS'de yaşanabilecek aksaklıklar.",
+    "scope": "Bu süreç akışı, doğrudan temin usulü ile hizmet alımı işlemleri kapsamında yürütülen faaliyetleri kapsar.",
+    "steps": [
+      {
+        "actor": "Dekanlık/Müdürlük/Bölüm Başkanlıkları",
+        "document": "Evrak",
+        "id": "s1",
+        "text": "Dekanlık/Müdürlük veya Bölüm Başkanlıklarından, hizmet alımına ilişkin taleplerin Taşınır ve Mali İşler Birimine sevk edilmesi.",
+        "type": "start"
+      },
+      {
+        "actor": "Taşınır ve Mali İşler Birim Görevlisi",
+        "document": "4734 Sayılı Kamu İhale Kanunu",
+        "id": "s2",
+        "text": "Hizmet işinin doğrudan temin sınırları içinde olup olmadığının araştırılması.",
+        "type": "process"
+      },
+      {
+        "actor": "Taşınır ve Mali İşler Birim Görevlisi",
+        "continueBranch": "no",
+        "document": "4734 Sayılı Kamu İhale Kanunu",
+        "id": "s3",
+        "noAction": "Süreç bir sonraki adımdan devam eder",
+        "text": "Sınırı aşıyor mu?",
+        "type": "decision",
+        "yesAction": "Doğrudan temin ile değil ihale ya da pazarlık usulü ile yapılması gerekir."
+      },
+      {
+        "actor": "Taşınır ve Mali İşler Birim Görevlisi",
+        "continueBranch": "yes",
+        "document": "EBYS Üzerinden Gerekli Yazışmalar İle",
+        "id": "s4",
+        "noAction": "Satın alma Dekanlık/Müdürlük tarafından iptal edilip ilgili birime bildirilebilir, İMDB'dan talep edilebilir ya da SGDB'dan ödenek talep edilebilir.",
+        "text": "İlgili Bütçe Kaleminde yeterli ödenek var mı?",
+        "type": "decision",
+        "yesAction": "Süreç bir sonraki adımdan devam eder"
+      },
+      {
+        "actor": "Taşınır ve Mali İşler Birim Görevlisi",
+        "document": "EBYS Üzerinden Gerekli Yazışmalar İle",
+        "id": "s5",
+        "text": "Dekanlık/Müdürlük Makamından 'Satın Alma Ön İzin Olur Belgesi'nin alınması",
+        "type": "process"
+      },
+      {
+        "actor": "Taşınır ve Mali İşler Birim Görevlisi",
+        "continueBranch": "yes",
+        "document": "EBYS Üzerinden Gerekli Yazışmalar İle",
+        "id": "s6",
+        "noAction": "Satın Alma İptal Edilir.",
+        "text": "OLUR'un görüşü uygun mu?",
+        "type": "decision",
+        "yesAction": "Süreç bir sonraki adımdan devam eder"
+      },
+      {
+        "actor": "Taşınır ve Mali İşler Birim Görevlisi",
+        "document": "Mali Yönetim Sistemi",
+        "id": "s7",
+        "text": "Mali Yönetim Sistemi (MYS) üzerinden Harcama Talimatı Onay Belgesi oluşturulur.",
+        "type": "process"
+      },
+      {
+        "actor": "Gerçekleştirme Görevlisi/Harcama Yetkilisi",
+        "document": "Mali Yönetim Sistemi",
+        "id": "s8",
+        "text": "Harcama Talimatı Onay Belgesi'nin Gerçekleştirme Görevlisi ve Harcama Yetkilisi tarafından onaylanması.",
+        "type": "process"
+      },
+      {
+        "actor": "Taşınır ve Mali İşler Birim Görevlisi",
+        "document": "4734 Sayılı Kamu İhale Kanunu",
+        "id": "s9",
+        "text": "4734 Sayılı Kamu İhale Kanununun 22. maddesinin d bendi uyarınca ise teklif mektupları hazırlanıp firmalara gönderilir, Piyasa Araştırma Komisyonu tarafından dönüş yapılan teklif mektupları incelenerek uygun görülen firmanın belirlenip Dekanlık/Müdürlük Makamından 'Sipariş Onay Yazısı'nın alınması ve ilgili firmaya gönderilmesi; 22. maddesinin a veya b bendi uyarınca ise Tek Kaynaktan Temin Edilen Mallara İlişkin Form düzenlenip Harcama Yetkilisi tarafından imzalanır ve ilgili firmaya 'Sipariş Onayı' yazısı gönderilir.",
+        "type": "process"
+      },
+      {
+        "actor": "Yüklenici Firma",
+        "document": "4734 Sayılı Kamu İhale Kanunu",
+        "id": "s10",
+        "text": "Firma tarafından belirtilen süre içerisinde hizmetin yerine getirilmesi",
+        "type": "process"
+      },
+      {
+        "actor": "Bakım - Onarım Talebinde Bulunan Personel",
+        "document": "4734 Sayılı Kamu İhale Kanunu",
+        "id": "s11",
+        "text": "Hizmet işi talebinde bulunan personel ön incelemede bulunup 'Hizmet İşleri Kabul Teklif Belgesi' düzenler.",
+        "type": "process"
+      },
+      {
+        "actor": "Muayene Kabul Komisyonu",
+        "document": "4734 Sayılı Kamu İhale Kanunu",
+        "id": "s12",
+        "text": "Muayene Kabul Komisyonunun hizmeti kontrol etmesi.",
+        "type": "process"
+      },
+      {
+        "actor": "Muayene Kabul Komisyonu",
+        "continueBranch": "yes",
+        "document": "4734 Sayılı Kamu İhale Kanunu",
+        "id": "s13",
+        "noAction": "Durum firmaya bildirilir ve gözüken eksikliklerin düzeltilmesi istenir.",
+        "text": "Firma hizmeti belirtilen şartlara uygun şekilde yerine getirmiş mi?",
+        "type": "decision",
+        "yesAction": "Süreç bir sonraki adımdan devam eder"
+      },
+      {
+        "actor": "Muayene Kabul Komisyonu",
+        "document": "4734 Sayılı Kamu İhale Kanunu",
+        "id": "s14",
+        "text": "Yüklenici Firma ve Muayene Kabul Komisyonu tarafından 'Hizmet İşleri Kabul Tutanağı' imzalanır.",
+        "type": "process"
+      },
+      {
+        "actor": "Taşınır ve Mali İşler Birim Görevlisi",
+        "document": "Mali Yönetim Sistemi",
+        "id": "s15",
+        "text": "2.000 TL'yi geçen alımlar için 'Vergi Borcu Yoktur' yazısı, fatura, yaklaşık maliyet çizelgesi, hizmet işleri teklif belgesi ve hizmet işleri kabul tutanağı belgeleri toplanarak MYS üzerinden Ödeme Emri Belgesi oluşturulur.",
+        "type": "process"
+      },
+      {
+        "actor": "Gerçekleştirme Görevlisi/Harcama Yetkilisi",
+        "document": "Mali Yönetim Sistemi",
+        "id": "s16",
+        "text": "Ödeme Emri Belgesi, Gerçekleştirme Görevlisi ve Harcama Yetkilisi tarafından onaylanarak Muhasebe Birimine (Strateji Geliştirme Daire Başkanlığına) gönderilir.",
+        "type": "process"
+      },
+      {
+        "actor": "Taşınır ve Mali İşler Birim Görevlisi",
+        "document": "Elden Zimmetle Teslim",
+        "id": "s17",
+        "text": "Ödemeye ilişkin evrakların orijinalleri ve ıslak imzalıları Strateji Geliştirme Daire Başkanlığına elden zimmet ile teslim edilir.",
+        "type": "process"
+      },
+      {
+        "actor": "Strateji Geliştirme Daire Başkanlığı",
+        "document": "Mali Yönetim Sistemi",
+        "id": "s18",
+        "text": "Strateji Geliştirme Daire Başkanlığı tarafından Ödeme Emri Belgesinde eksiklik ya da hata olup olmadığı kontrol edilir.",
+        "type": "process"
+      },
+      {
+        "actor": "Strateji Geliştirme Daire Başkanlığı",
+        "continueBranch": "no",
+        "document": "Mali Yönetim Sistemi",
+        "id": "s19",
+        "noAction": "Süreç bir sonraki adımdan devam eder",
+        "text": "Ödeme Emrinde eksiklik ya da hata var mı?",
+        "type": "decision",
+        "yesAction": "İade edilen Ödeme Emri Belgesi belirtilen eksiklikler düzeltilerek baştan düzenlenir."
+      },
+      {
+        "actor": "Taşınır ve Mali İşler Birim Görevlisi",
+        "document": "",
+        "id": "s20",
+        "text": "Strateji Geliştirme Daire Başkanlığı tarafından onaylanan ödemeye ilişkin evrakların ıslak imzalıları ve fotokopileri o yıla ilişkin tutulan klasörde dosyalanır. Süreç tamamlanmış olur.",
+        "type": "end"
+      }
+    ],
+    "title": "AKADEMİK BİRİMLER DOĞRUDAN TEMİN USULÜ İLE HİZMET ALIMI İŞ AKIŞ SÜRECİ"
+  },
+  {
+    "category": "akademik",
+    "controls": "Akademik Teşvik Yönetmeliği",
+    "docNo": "DİS-086",
+    "file": "145361.pdf",
+    "owner": "Dekanlık/Müdürlük/Personel İşleri Birim Görevlisi/Akademik Personel/Bölüm Ön İnceleme Kurulu/Bölüm Başkanlığı",
+    "publishDate": "23.10.2018/75",
+    "purpose": "Bu süreç akışının amacı, Akademik Teşvik işlemleri kapsamında yürütülen faaliyetlerin her bir aşaması için standart bir yöntem belirlemek.",
+    "revision": "01 (24.04.2026/163)",
+    "risks": "Mevzuata uymama, kamu zararı.",
+    "scope": "Bu süreç akışı, akademik teşvik işlemleri kapsamında yürütülen tüm faaliyetleri kapsar.",
+    "steps": [
+      {
+        "actor": "Strateji Geliştirme Daire Başkanlığı",
+        "document": "Üniversite Web Sayfası",
+        "id": "s1",
+        "text": "Strateji Geliştirme Daire Başkanlığı tarafından yayınlanan Akademik Teşvik Takvimi Üniversite Web Sayfasında tüm akademik personele duyurulur.",
+        "type": "start"
+      },
+      {
+        "actor": "Akademik Personel",
+        "document": "ATÖSİS",
+        "id": "s2",
+        "text": "Akademik personel tarafından doldurulan akademik teşvik başvuru formları, ATÖSİS üzerinden Bölüm Akademik Teşvik Komisyonu üyelerine gönderilir.",
+        "type": "process"
+      },
+      {
+        "actor": "Bölüm Akademik Teşvik Komisyonu",
+        "document": "ATÖSİS",
+        "id": "s3",
+        "text": "Akademik teşvik başvuruları Bölüm Akademik Teşvik Komisyonu tarafından incelenir.",
+        "type": "process"
+      },
+      {
+        "actor": "Bölüm Akademik Teşvik Komisyonu",
+        "continueBranch": "yes",
+        "document": "ATÖSİS",
+        "id": "s4",
+        "noAction": "Form ve puanların güncellenmesi için ilgili akademik personele iade edilir ve form yenilenir.",
+        "text": "Uygun mu?",
+        "type": "decision",
+        "yesAction": "Süreç bir sonraki adımdan devam eder"
+      },
+      {
+        "actor": "Bölüm Başkanlığı",
+        "document": "EBYS",
+        "id": "s5",
+        "text": "Bölüm Akademik Teşvik Komisyonu tarafından onaylanan başvuru formları Bölüm Yazısı ile Dekanlığa/Müdürlüğe gönderilir.",
+        "type": "process"
+      },
+      {
+        "actor": "Personel İşleri Birim Görevlisi",
+        "document": "EBYS",
+        "id": "s6",
+        "text": "Bölüm yazıları ve elden teslim edilen evrak Dekanlık tarafından kontrol edilir.",
+        "type": "process"
+      },
+      {
+        "actor": "Personel İşleri Birim Görevlisi",
+        "continueBranch": "yes",
+        "document": "EBYS",
+        "id": "s7",
+        "noAction": "Üst yazıda belirtilen evraka ilişkin eksiklikler tamamlanır.",
+        "text": "Uygun mu?",
+        "type": "decision",
+        "yesAction": "Süreç bir sonraki adımdan devam eder"
+      },
+      {
+        "actor": "Personel İşleri Birim Görevlisi",
+        "document": "EBYS",
+        "id": "s8",
+        "text": "Sürece ait tüm belgeler Dekanlık/Müdürlük üst yazısıyla Strateji Geliştirme Daire Başkanlığına gönderilir.",
+        "type": "end"
+      }
+    ],
+    "title": "AKADEMİK BİRİMLER AKADEMİK TEŞVİK SÜRECİ İŞ AKIŞ SÜRECİ"
+  },
+  {
+    "category": "akademik",
+    "controls": "Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik",
+    "docNo": "DİS-087",
+    "file": "145362.pdf",
+    "owner": "Dekanlık/Müdürlük/Personel İşleri Birim Görevlisi",
+    "publishDate": "23.10.2018/75",
+    "purpose": "Bu süreç akışının amacı, Araştırma Görevlisi ve Öğretim Görevlisi görev uzatma işlemleri kapsamında yürütülen faaliyetlerin her bir aşaması için standart bir yöntem belirlemek.",
+    "revision": "01 (24.04.2026/163)",
+    "risks": "Eksik evrak bulunması durumunda görev süresi uzatma işleminin gerçekleşmemesi.",
+    "scope": "Bu süreç akışı, Araştırma Görevlisi ve Öğretim Görevlisi görev uzatma işlemlerini kapsamaktadır.",
+    "steps": [
+      {
+        "actor": "Personel İşleri Birim Görevlisi",
+        "document": "EBYS",
+        "id": "s1",
+        "text": "Görev süresi sona erecek araştırma görevlileri ve öğretim görevlileri hakkında 2 ay önceden boş atanma formları ile bölüm başkanlıklarına yazı yazılır.",
+        "type": "start"
+      },
+      {
+        "actor": "Bölüm Sekreterliği",
+        "document": "EBYS",
+        "id": "s2",
+        "text": "Bölüm Başkanlıkları tarafından ilgili öğretim elemanlarına \"Yeniden Atanma Formları\" gönderilir.",
+        "type": "process"
+      },
+      {
+        "actor": "İlgili Akademik Personel",
+        "document": "Yeniden Atanma Formları",
+        "id": "s3",
+        "text": "Yeniden Atanma Formları, Danışman ve Bölüm Başkanlığına yeniden atamanın uygunluğunun değerlendirilmesi için sunulur.",
+        "type": "process"
+      },
+      {
+        "actor": "Danışman ve Bölüm Başkanlığı",
+        "document": "Yeniden Atanma Formları",
+        "id": "s4",
+        "text": "Yeniden atanma formları Danışman ve Bölüm Başkanlığınca incelenir.",
+        "type": "process"
+      },
+      {
+        "actor": "Danışman ve Bölüm Başkanlığı",
+        "continueBranch": "yes",
+        "document": "Yeniden Atanma Formları",
+        "id": "s5",
+        "noAction": "İlgili personelin ilişiğinin kesilmesine dair görüş Dekanlığa/Müdürlüğe bildirilir.",
+        "text": "Uygun mu?",
+        "type": "decision",
+        "yesAction": "Süreç bir sonraki adımdan devam eder"
+      },
+      {
+        "actor": "Bölüm Başkanlığı",
+        "document": "EBYS",
+        "id": "s6",
+        "text": "Yeniden Atanma Formları üst yazı ile Dekanlığa gönderilir.",
+        "type": "process"
+      },
+      {
+        "actor": "Personel İşleri Birim Görevlisi",
+        "document": "Birim Yönetim Kurulu Gündemi",
+        "id": "s7",
+        "text": "İlgili belgeler Birim Yönetim Kurulunda görüşülmek üzere gündeme alınır.",
+        "type": "process"
+      },
+      {
+        "actor": "Birim Yönetim Kurulu",
+        "document": "Birim Yönetim Kurulu Kararı",
+        "id": "s8",
+        "text": "Akademik personelin görev süresi uzatımıyla ilgili evrak Birim Yönetim Kurulunda görüşülür.",
+        "type": "process"
+      },
+      {
+        "actor": "Birim Yönetim Kurulu",
+        "continueBranch": "yes",
+        "document": "Birim Yönetim Kurulu Kararı",
+        "id": "s9",
+        "noAction": "İlgili akademik personelin ilişiğinin kesilmesine dair karar alınarak Rektörlük makamına arz edilir.",
+        "text": "Uygun mu?",
+        "type": "decision",
+        "yesAction": "Süreç bir sonraki adımdan devam eder"
+      },
+      {
+        "actor": "Personel İşleri Birim Görevlisi",
+        "document": "EBYS",
+        "id": "s10",
+        "text": "Birim Yönetim Kurulu Karar Örneği, görev uzatma evrakıyla üst yazı ekinde Personel Daire Başkanlığına gönderilir.",
+        "type": "process"
+      },
+      {
+        "actor": "Personel Daire Başkanlığı",
+        "document": "EBYS",
+        "id": "s11",
+        "text": "Personel Daire Başkanlığı tarafından Rektörlük Makamı Onayına sunulur.",
+        "type": "process"
+      },
+      {
+        "actor": "Personel Daire Başkanlığı",
+        "continueBranch": "yes",
+        "document": "EBYS",
+        "id": "s12",
+        "noAction": "İlgili personelin görev süresi işlemi yapılmadan ilişiği kesilir.",
+        "text": "Uygun mu?",
+        "type": "decision",
+        "yesAction": "Süreç bir sonraki adımdan devam eder"
+      },
+      {
+        "actor": "Personel Daire Başkanlığı",
+        "document": "Rektörlük Olur'u",
+        "id": "s13",
+        "text": "Rektörlük Makamı tarafından imzalanan Rektörlük Olur'u Birime ve Strateji Geliştirme Daire Başkanlığına gönderilir.",
+        "type": "end"
+      }
+    ],
+    "title": "AKADEMİK BİRİMLER ARAŞTIRMA GÖREVLİSİ VE ÖĞRETİM GÖREVLİSİ GÖREV UZATMA SÜRECİ İŞ AKIŞ SÜRECİ"
+  },
+  {
+    "category": "akademik",
+    "controls": "Akademik Teşkilat Yönetmeliği",
+    "docNo": "DİS-088",
+    "file": "145363.pdf",
+    "owner": "Dekanlık/Müdürlük/Bölüm Başkanlığı/Personel İşleri Birim Görevlisi",
+    "publishDate": "23.10.2018/75",
+    "purpose": "Bu süreç akışının amacı, Bölüm Başkanlığına atanma işlemleri kapsamında yürütülen faaliyetlerin her bir aşaması için standart bir yöntem belirlemek.",
+    "revision": "01 (24.04.2026/163)",
+    "risks": "Seçim veya atanma esnasında mevzuata aykırı işlem yapılması durumunda atamanın iptali.",
+    "scope": "Bu süreç akışı, Bölüm Başkanı atama işlemleri kapsamında yürütülen tüm faaliyetleri kapsar.",
+    "steps": [
+      {
+        "actor": "Personel İşleri Birim Görevlisi",
+        "document": "EBYS",
+        "id": "step-1",
+        "text": "Akademik Teşkilat Yönetmeliği uyarınca görev süresi sona eren veya görevinden ayrılan Bölüm Başkanlığı makamının boş kalması durumunda Anabilim Dalı Başkanlıklarına yazı yazılır.",
+        "type": "start"
+      },
+      {
+        "actor": "Dekan",
+        "document": "EBYS",
+        "id": "step-2",
+        "text": "Anabilim Dalı Başkanlarından Bölüm Başkanı adaylarına ilişkin yazılı görüş alınır.",
+        "type": "process"
+      },
+      {
+        "actor": "Dekan",
+        "document": "EBYS",
+        "id": "step-3",
+        "text": "Dekan, anabilim dalı başkanlarının görüşlerini değerlendirir ve Bölüm Başkanı adayını belirler.",
+        "type": "process"
+      },
+      {
+        "actor": "Personel İşleri Birim Görevlisi",
+        "document": "EBYS",
+        "id": "step-4",
+        "text": "Bölüm Başkanlığı için düşünülen adayın idare görevi var mı bakılır. (Yüksekokullarda Müdür Rektörlüğe önerir ve Bölüm Başkanı Rektör tarafından atanır.)",
+        "type": "process"
+      },
+      {
+        "actor": "Personel İşleri Birim Görevlisi",
+        "continueBranch": "yes",
+        "document": "EBYS",
+        "id": "step-5",
+        "noAction": "Rektörlük Makamından onay alınır.",
+        "text": "Uygun mu?",
+        "type": "decision",
+        "yesAction": "Süreç bir sonraki adımdan devam eder."
+      },
+      {
+        "actor": "Personel İşleri Birim Görevlisi",
+        "document": "EBYS",
+        "id": "step-6",
+        "text": "Dekan tarafından atanan Bölüm Başkanı üst yazı ile Rektörlüğe, Bölümüne, ilgiliye ve Strateji Geliştirme Daire Başkanlığına gönderilir.",
+        "type": "end"
+      }
+    ],
+    "title": "AKADEMİK BİRİMLER BÖLÜM BAŞKANI ATAMASI İŞ AKIŞ SÜRECİ"
+  },
+  {
+    "category": "akademik",
+    "controls": "Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği",
+    "docNo": "DİS-089",
+    "file": "145364.pdf",
+    "owner": "Dekanlık/Müdürlük/Bölüm Başkanlığı/Personel İşleri Birim Görevlisi",
+    "publishDate": "23.10.2018/75",
+    "purpose": "Bu süreç akışının amacı, Doktor Öğretim Üyesi alımı işlemleri kapsamında yürütülen faaliyetlerin her bir aşaması için standart bir yöntem belirlemek.",
+    "revision": "01 (24.04.2026/163)",
+    "risks": "Eksik evrak bulunması durumunda atamanın iptali",
+    "scope": "Bu süreç akışı, Doktor Öğretim Üyesi alımı işlemleri kapsamında yürütülen tüm faaliyetleri kapsar.",
+    "steps": [
+      {
+        "actor": "Personel Daire Başkanlığı",
+        "document": "Akademik İlan",
+        "id": "step-1",
+        "text": "Birimlerin ihtiyacına göre Doktor Öğretim Üyesi alımı ile ilgili ilana çıkar.",
+        "type": "start"
+      },
+      {
+        "actor": "Dekanlık / Müdürlük",
+        "document": "Başvuru Otomasyon Sistemi",
+        "id": "step-2",
+        "text": "Dekanlık/Müdürlük, başvuru otomasyon sistemi üzerinden yapılan müracaatların kontrolünü gerçekleştirir.",
+        "type": "process"
+      },
+      {
+        "actor": "Birim Atanma ve Yükseltilme Komisyonu",
+        "document": "Formlar",
+        "id": "step-3",
+        "text": "Akademik İlana başvuran adaylara ilişkin İlk Atama Formu ve yayınlar Birim Komisyonu tarafından incelenir.",
+        "type": "process"
+      },
+      {
+        "actor": "Birim Atanma ve Yükseltilme Komisyonu",
+        "continueBranch": "yes",
+        "document": "Formlar",
+        "id": "step-4",
+        "noAction": "Başvuru şartlarını taşımayan adaylar reddedilir.",
+        "text": "Uygun mu?",
+        "type": "decision",
+        "yesAction": "Süreç bir sonraki adımdan devam eder."
+      },
+      {
+        "actor": "Dekanlık / Müdürlük",
+        "document": "2547 sayılı Yükseköğretim Kanunu",
+        "id": "step-5",
+        "text": "2547 sayılı Yükseköğretim Kanununun 23. maddesine göre biri o birimin yöneticisi, biri de o üniversite dışından olmak üzere üç profesör veya doçent tespit edilerek Bilim Jürisi oluşturulur.",
+        "type": "process"
+      },
+      {
+        "actor": "Personel İşleri Birim Görevlisi",
+        "document": "Başvuru Otomasyon Sistemi",
+        "id": "step-6",
+        "text": "Komisyon tarafından onaylanan yayın ve müracaat evrakı başvuru otomasyon sistemi üzerinden Bilim Jürilerine gönderilir.",
+        "type": "process"
+      },
+      {
+        "actor": "Bilim Jürisi",
+        "document": "Bilim Jürisi Raporu",
+        "id": "step-7",
+        "text": "Bilim Jürileri adayın yayın ve çalışmalarını değerlendirir.",
+        "type": "process"
+      },
+      {
+        "actor": "Bilim Jürisi",
+        "continueBranch": "yes",
+        "document": "Bilim Jürisi Raporu",
+        "id": "step-8",
+        "noAction": "Başvuru şartlarını taşımayan adaylara ilişkin olumsuz raporunu başvuru otomasyon sistemine yükler.",
+        "text": "Uygun mu?",
+        "type": "decision",
+        "yesAction": "Süreç bir sonraki adımdan devam eder."
+      },
+      {
+        "actor": "Personel İşleri Birim Görevlisi",
+        "document": "EBYS",
+        "id": "step-9",
+        "text": "Bilim Jürisinden gelen jüri raporlarını gündem maddesine alır.",
+        "type": "process"
+      },
+      {
+        "actor": "Birim Yönetim Kurulu",
+        "document": "Birim Yönetim Kurulu Kararı",
+        "id": "step-10",
+        "text": "Birim Yönetim Kurulu kapalı zarfa gelen jüri raporlarını değerlendirir.",
+        "type": "process"
+      },
+      {
+        "actor": "Birim Yönetim Kurulu",
+        "continueBranch": "yes",
+        "document": "Birim Yönetim Kurulu Kararı",
+        "id": "step-11",
+        "noAction": "Uygun olmadığına dair görüş adaya ve Rektörlük Makamına arz eder.",
+        "text": "Uygun mu?",
+        "type": "decision",
+        "yesAction": "Süreç bir sonraki adımdan devam eder."
+      },
+      {
+        "actor": "Personel Daire Başkanlığı",
+        "document": "EBYS",
+        "id": "step-12",
+        "text": "Alınan Birim Yönetim Kurulu Karar Örneği Personel Daire Başkanlığına gönderilir.",
+        "type": "process"
+      },
+      {
+        "actor": "Personel Daire Başkanlığı",
+        "document": "Güvenlik Soruşturması Evrakı",
+        "id": "step-13",
+        "text": "Güvenlik soruşturması yapılır.",
+        "type": "process"
+      },
+      {
+        "actor": "Personel Daire Başkanlığı",
+        "continueBranch": "yes",
+        "document": "Güvenlik Soruşturması Evrakı",
+        "id": "step-14",
+        "noAction": "Kişiye tebliğ edilir.",
+        "text": "Uygun mu?",
+        "type": "decision",
+        "yesAction": "Süreç bir sonraki adımdan devam eder."
+      },
+      {
+        "actor": "Personel Daire Başkanlığı",
+        "document": "EBYS",
+        "id": "step-15",
+        "text": "Atama yapılması için ilgili birime yazı yazılır.",
+        "type": "process"
+      },
+      {
+        "actor": "İlgili Birim",
+        "document": "Birim Yönetim Kurulu Kararı",
+        "id": "step-16",
+        "text": "Birim Yönetim Kurulu Kararı alınıp Rektörlüğe gönderilir.",
+        "type": "end"
+      }
+    ],
+    "title": "AKADEMİK BİRİMLER DR. ÖĞRETİM ÜYESİ ALIMI İŞ AKIŞ SÜRECİ"
+  },
+  {
+    "category": "akademik",
+    "controls": "657 sayılı Devlet Memurları Kanunu",
+    "docNo": "DİS-090",
+    "file": "145365.pdf",
+    "owner": "Dekanlık/Müdürlük/Personel İşleri Birim Görevlisi/Akademik ve İdari Personel",
+    "publishDate": "23.10.2018/75",
+    "purpose": "Bu süreç akışının amacı, Akademik ve İdari Personelin Yıllık İzin işlemleri kapsamında yürütülen faaliyetlerin her bir aşaması için standart bir yöntem belirlemek.",
+    "revision": "01 (24.04.2026/163)",
+    "risks": "Akademik takvimde kullanılmak istenen yıllık izinlerin Bölüm Başkanlığı veya Dekanlık tarafından reddi.",
+    "scope": "Bu süreç akışı, yıllık izin işlemleri kapsamında yürütülen tüm faaliyetleri kapsar.",
+    "steps": [
+      {
+        "actor": "Yıllık İzin Talep Eden Personel",
+        "document": "EBYS",
+        "id": "step-1",
+        "text": "EBYS üzerinden hazırlanan \"İzin ve Vekâlet Formu\" e-imzalı olarak ilk amire gönderilir.",
+        "type": "start"
+      },
+      {
+        "actor": "Personel İşleri Birim Görevlisi",
+        "document": "EBYS",
+        "id": "step-2",
+        "text": "İlk amir tarafından kontrol edilip imzalanan form, imzalaması için birim en üst amirine gönderilir.",
+        "type": "process"
+      },
+      {
+        "actor": "Birim Amiri",
+        "document": "EBYS",
+        "id": "step-3",
+        "text": "İzin ve Vekâlet Formu ilgili birim en üst amiri tarafından incelenir.",
+        "type": "process"
+      },
+      {
+        "actor": "Birim Amiri",
+        "continueBranch": "yes",
+        "document": "EBYS",
+        "id": "step-4",
+        "noAction": "İzin talebi reddedilir veya izin günleri güncellenmek üzere talep sahibi personele iade edilir.",
+        "text": "Uygun mu?",
+        "type": "decision",
+        "yesAction": "Süreç bir sonraki adımdan devam eder."
+      },
+      {
+        "actor": "Personel Daire Başkanlığı",
+        "document": "Personel Web Otomasyonu",
+        "id": "step-5",
+        "text": "İmzaları tamamlanan form, izin talebinde bulunan personelin bilgisine EBYS üzerinden gönderilir ve Personel Web Otomasyonunda izin günleri otomatik olarak güncellenir.",
+        "type": "end"
+      }
+    ],
+    "title": "AKADEMİK BİRİMLER YILLIK İZİN İŞ AKIŞ SÜRECİ"
+  },
+  {
+    "category": "akademik",
+    "controls": "2547 sayılı Yükseköğretim Kanunu",
+    "docNo": "DİS-091",
+    "file": "145366.pdf",
+    "owner": "Dekanlık/Müdürlük/Bölüm Başkanlığı/Akademik ve İdari Personel/Personel İşleri Birim Görevlisi",
+    "publishDate": "23.10.2018/75",
+    "purpose": "Bu süreç akışının amacı, yurt içi ve yurt dışı görevlendirme işlemleri kapsamında yürütülen faaliyetlerin her bir aşaması için standart bir yöntem belirlemek.",
+    "revision": "01 (24.04.2026/163)",
+    "risks": "Eksik evrak.",
+    "scope": "Bu süreç akışı, yurt içi ve yurt dışı görevlendirme işlemlerini kapsamaktadır.",
+    "steps": [
+      {
+        "actor": "Öğretim Elemanı/Bölüm Sekreteri",
+        "document": "EBYS",
+        "id": "step-1",
+        "text": "Öğretim elemanının görevlendirilmesine ilişkin belgeler bölüm üst yazısıyla Dekanlık/Müdürlüğe gönderilir.",
+        "type": "start"
+      },
+      {
+        "actor": "Personel İşleri Birim Görevlisi/Müdürlük-Makam Sekreteri",
+        "document": "EBYS",
+        "id": "step-2",
+        "text": "Dekan/Müdür uhdesindeki görevlendirmeler birim amiri tarafından değerlendirilir.",
+        "type": "process"
+      },
+      {
+        "actor": "Makam Sekreteri/Personel İşleri Birim Görevlisi",
+        "document": "Birim Yönetim Kurulu",
+        "id": "step-3",
+        "text": "Birim Yönetim Kurulu tarafından görüşülmesi gereken görevlendirmelere ilişkin karar alınır.",
+        "type": "process"
+      },
+      {
+        "actor": "Makam Sekreteri/Personel İşleri Birim Görevlisi",
+        "continueBranch": "yes",
+        "document": "Birim Yönetim Kurulu",
+        "id": "step-4",
+        "noAction": "Bölüm Başkanlığına geri bildirim yapılır.",
+        "text": "Uygun mu?",
+        "type": "decision",
+        "yesAction": "Süreç bir sonraki adımdan devam eder."
+      },
+      {
+        "actor": "Makam Sekreteri/Personel İşleri Birim Görevlisi",
+        "document": "EBYS",
+        "id": "step-5",
+        "text": "Dekan/Müdür imzasıyla ya da gerekli hallerde Birim Yönetim Kurulu Karar Örneğine görevlendirme evrakı da eklenmek suretiyle Personel Daire Başkanlığı'na üst yazısı yazılır.",
+        "type": "process"
+      },
+      {
+        "actor": "Personel Daire Başkanlığı",
+        "document": "EBYS",
+        "id": "step-6",
+        "text": "Rektörlük Makamı tarafından onaylanan Olur evrakı Dekanlığa/Müdürlüğe ve ilgili personele sevk edilir.",
+        "type": "end"
+      }
+    ],
+    "title": "AKADEMİK BİRİMLER YURT İÇİ – YURT DIŞI GÖREVLENDİRME İŞ AKIŞ SÜRECİ"
+  },
+  {
+    "category": "idari",
+    "controls": "İş akışı tamamlanmadan önce hazırlanan belgelerin Taşınır Mal Yönetmeliğine uygunluğu.",
+    "docNo": "DIS-092",
+    "file": "145368.pdf",
+    "owner": "Harcama Yetkilisi",
+    "publishDate": "23.10.2018/75",
+    "purpose": "Bu süreç akışının amacı, Tüketim Malzemeleri Çıkışı için yürütülen faaliyetlerin her bir adımının sorumlusunu ve çıktısını da içeren standart bir yöntem belirlemektir.",
+    "revision": "0",
+    "risks": "Taşıma sırasında meydana gelebilecek kazalar. TKYS üzerinden alınan evraklardaki eksiklik. Eksik/Fazla/Yanlış malzeme teslimi.",
+    "scope": "Bu süreç akışı, Akademik birimler envanterinde bulunan sarf malzemeleri kapsar.",
+    "steps": [
+      {
+        "actor": "Taşınır Kayıt Yetkilisi",
+        "document": "EBYS",
+        "id": "step-1",
+        "text": "Sarf Malzeme talebinde bulunan personel ya da birimden EBYS üzerinden talep yazısı gelir.",
+        "type": "start"
+      },
+      {
+        "actor": "Taşınır Kayıt Yetkilisi",
+        "document": "EBYS",
+        "id": "step-2",
+        "text": "Taşınır Kayıt Yetkilisi tarafından stoklar kontrol edilerek, İstek Yetkilisi bilgilendirilir.",
+        "type": "process"
+      },
+      {
+        "actor": "İstek Yetkilisi",
+        "continueBranch": "yes",
+        "document": "TKYS",
+        "id": "step-3",
+        "noAction": "Kendi biriminde yoksa sarf malzemenin bulunduğu ilgili birimden istek yapılır.",
+        "text": "Uygun mu?",
+        "type": "decision",
+        "yesAction": "Kendi biriminde mevcutsa kendi biriminden istek yapılır."
+      },
+      {
+        "actor": "İstek Yetkilisi",
+        "document": "TKYS",
+        "id": "step-4",
+        "text": "Kendi biriminde mevcutsa kendi biriminden, kendi biriminde yoksa sarf malzemenin bulunduğu ilgili birimden istek yapılır.",
+        "type": "process"
+      },
+      {
+        "actor": "Taşınır Kayıt Yetkilisi",
+        "document": "TİF",
+        "id": "step-5",
+        "text": "TKYS üzerinden gelen Taşınır İstek Belgesi Birim Taşınır ya da İstek yapılan birim Taşınır Kayıt Yetkilisi tarafından tüketim çıkışı yapılarak karşılanır. TKYS üzerinden alınan evrakların imza işlemleri tamamlanır.",
+        "type": "process"
+      },
+      {
+        "actor": "Taşınır Kayıt Yetkilisi",
+        "document": "EBYS",
+        "id": "step-6",
+        "text": "Tüketim çıkış işlemleri, 3'er aylık dönemler halinde MYS'ye gönderilir, dönem raporları Harcama Yetkilisine imzalatılır ve muhasebeleşmesi için Strateji Geliştirme Daire Başkanlığına gönderilir.",
+        "type": "end"
+      }
+    ],
+    "title": "AKADEMİK BİRİMLER TÜKETİM MALZEMELERİ ÇIKIŞ İŞ AKIŞ SÜRECİ"
+  },
+  {
+    "category": "idari",
+    "controls": "İş akışı tamamlanmadan önce hazırlanan belgelerin Taşınır Mal Yönetmeliğine uygunluğu.",
+    "docNo": "DİS-093",
+    "file": "145369.pdf",
+    "owner": "Harcama Yetkilisi",
+    "publishDate": "23.10.2018/75",
+    "purpose": "Bu süreç akışının amacı, Taşınır Devir Alma için yürütülen faaliyetlerin her bir adımının sorumlusunu ve çıktısını da içeren standart bir yöntem belirlemektir.",
+    "revision": "00",
+    "risks": "Taşıma sırasında meydana gelebilecek kazalar. TKYS üzerinden alınan evraklardaki eksiklik.",
+    "scope": "Bu süreç akışı, Akademik Birimler bünyesinde bulunan tüm taşınırları kapsar.",
+    "steps": [
+      {
+        "actor": "Taşınır Kayıt Yetkilisi",
+        "document": "EBYS",
+        "id": "step-1",
+        "text": "Taşınır malı talep eden kişiden ya da birimden EBYS üzerinden istek yazısı gelir.",
+        "type": "start"
+      },
+      {
+        "actor": "Taşınır Kayıt Yetkilisi",
+        "document": "EBYS",
+        "id": "step-2",
+        "text": "Talep edilen ürün stoklarda yoksa, Taşınırın ilgili olduğu birime talep yazısı yazılır.",
+        "type": "process"
+      },
+      {
+        "actor": "Harcama Yetkilisi",
+        "continueBranch": "yes",
+        "document": "EBYS",
+        "id": "step-3",
+        "noAction": "İşlem Sonlandırılır.",
+        "text": "Uygun mu?",
+        "type": "decision",
+        "yesAction": "Süreç bir sonraki adımdan devam eder."
+      },
+      {
+        "actor": "Taşınır Kayıt Yetkilisi",
+        "document": "TKYS",
+        "id": "step-4",
+        "text": "İstek yapılan taşınır, Taşınır Kayıt Yetkilisi tarafından TKYS üzerinden ilgili harcama birimine devir yapılır. Daha sonra istek yapan birim, ambar güncelleyerek taşınırı TKYS üzerinden kendi envanterine kaydeder. Düzenlenen TİF TKYS üzerinden MYS'ye gönderilir. Muhasebeleştirme yapılır. Taşınır ilgili harcama birimine teslim edilir.",
+        "type": "process"
+      },
+      {
+        "actor": "Taşınır Kayıt Yetkilisi",
+        "document": "TİF",
+        "id": "step-5",
+        "text": "Giriş ve Çıkış Taşınır İşlem Fişleri'nden (TİF) ikişer nüsha düzenlenerek, her biri ilgili birimlerde kalacak şekilde Taşınır Kayıt Yetkilileri tarafından imzalanır.",
+        "type": "process"
+      },
+      {
+        "actor": "Taşınır Kayıt Yetkilisi",
+        "document": "TİF",
+        "id": "step-6",
+        "text": "Mal/Malzemeye barkod yapıştırılarak kullanıma hazır hale getirilir. Taşınır ambara alınır. Dosyalar arşive kaldırılır.",
+        "type": "end"
+      }
+    ],
+    "title": "AKADEMİK BİRİMLER TAŞINIR DEVİR ALMA İŞ AKIŞ SÜRECİ"
+  },
+  {
+    "category": "idari",
+    "controls": "İş akışı tamamlanmadan önce hazırlanan belgelerin Taşınır Mal Yönetmeliğine uygunluğu.",
+    "docNo": "DIS-094",
+    "file": "145370.pdf",
+    "owner": "Harcama Yetkilisi",
+    "publishDate": "23.10.2018/75",
+    "purpose": "Bu süreç akışının amacı, Taşınır Zimmet Verme/Düşme için yürütülen faaliyetlerin her bir adımının sorumlusunu belirlemektir.",
+    "revision": "0",
+    "risks": "Taşıma sürecinde meydana gelebilecek kazalar, TKYS üzerinden alınan evraklarda eksiklik.",
+    "scope": "Bu süreç akışı, akademik birimlerde bulunan tüm taşınır malzemeleri kapsar.",
+    "steps": [
+      {
+        "actor": "Taşınır Kayıt Yetkilisi",
+        "document": "EBYS",
+        "id": "1",
+        "text": "Taşınır Malı Talep Eden kişiden EBYS üzerinden istek yazısı gelir.",
+        "type": "start"
+      },
+      {
+        "actor": "Taşınır Kayıt Yetkilisi",
+        "document": "EBYS",
+        "id": "2",
+        "text": "Harcama Yetkilisinden istenen taşınır malların teslim edilmesi konusunda onay alınır.",
+        "type": "process"
+      },
+      {
+        "actor": "Taşınır Kayıt Yetkilisi",
+        "continueBranch": "yes",
+        "document": "EBYS",
+        "id": "3",
+        "noAction": "Talep Reddedilir.",
+        "text": "Uygun mu?",
+        "type": "decision",
+        "yesAction": "Süreç bir sonraki adımdan devam eder"
+      },
+      {
+        "actor": "Taşınır Kayıt Yetkilisi",
+        "document": "TKYS",
+        "id": "4",
+        "text": "TKYS üzerinden kişi taşınır teslim belgesi düzenlenir.",
+        "type": "process"
+      },
+      {
+        "actor": "Taşınır Kayıt Yetkilisi",
+        "document": "Taşınır Teslim Belgesi",
+        "id": "5",
+        "text": "Zimmet Fişlerinden (TİF) ikişer nüsha düzenlenerek, her biri Taşınır Kayıt Yetkilisi ve demirbaşı teslim alan kişi tarafından imzalanır.",
+        "type": "process"
+      },
+      {
+        "actor": "Taşınır Kayıt Yetkilisi",
+        "document": "TKYS",
+        "id": "6",
+        "text": "Teslim Fişlerinden iki nüsha düzenlenerek, her biri Taşınır Kayıt Yetkilisi ve teslim alan kişi tarafından imzalanır.",
+        "type": "process"
+      },
+      {
+        "actor": "Taşınır Kayıt Yetkilisi",
+        "continueBranch": "yes",
+        "document": "TKYS",
+        "id": "7",
+        "noAction": "Taşınırın bedeli ilgili mevzuata göre tahsil edilir.",
+        "text": "Uygun mu?",
+        "type": "decision",
+        "yesAction": "Süreç bir sonraki adımdan devam eder"
+      },
+      {
+        "actor": "Taşınır Kayıt Yetkilisi",
+        "document": "Taşınır İade Belgesi",
+        "id": "8",
+        "text": "TKYS üzerinden taşınır iade işlemi yapılır. Taşınır ambarda güvenli bir şekilde saklanır, dosyası arşive kaldırılır.",
+        "type": "end"
+      }
+    ],
+    "title": "AKADEMİK BİRİMLER ZİMMET VERME – DÜŞME İŞ AKIŞ SÜRECİ"
+  },
+  {
+    "category": "idari",
+    "controls": "İş akışı tamamlanmadan önce hazırlanan belgelerin Taşınır Mal Yönetmeliğine uygunluğu.",
+    "docNo": "DIS-095",
+    "file": "145371.pdf",
+    "owner": "Harcama Yetkilisi",
+    "publishDate": "23.10.2018/75",
+    "purpose": "Bu süreç akışının amacı, Hurdaya Ayırma için yürütülen faaliyetlerin her bir adımının sorumlusunu ve çıktısını da içeren standart bir yöntem belirlemektir.",
+    "revision": "0",
+    "risks": "Taşıma sürecinde meydana gelebilecek kazalar, TKYS üzerinden alınan evraklarda eksiklik, hurda malın tespiti konusundaki kararlar.",
+    "scope": "Bu süreç akışı, akademik birimlerde bulunan taşınır malzemeleri kapsar.",
+    "steps": [
+      {
+        "actor": "Harcama Yetkilisi",
+        "document": "EBYS",
+        "id": "1",
+        "text": "Hurdaya ayrılması gereken malzemelerin tespiti için Harcama Yetkilisi tarafından hurda komisyonu görevlendirmesi yapılır.",
+        "type": "start"
+      },
+      {
+        "actor": "Hurda Komisyonu",
+        "document": "EBYS",
+        "id": "2",
+        "text": "Hurda Komisyonu belirlenen malzemeler için gerekli incelemeleri yapar. Görüşünü Harcama Yetkilisine sunar.",
+        "type": "process"
+      },
+      {
+        "actor": "Harcama Yetkilisi",
+        "continueBranch": "yes",
+        "document": "EBYS",
+        "id": "3",
+        "noAction": "Hurda Komisyonu belirlenen malzemeler için yeniden inceleme yapar ve görüşünü Harcama Yetkilisine sunar.",
+        "text": "Uygun mu?",
+        "type": "decision",
+        "yesAction": "Süreç bir sonraki adımdan devam eder"
+      },
+      {
+        "actor": "Taşınır Kayıt Yetkilisi",
+        "document": "Taşınır Teslim Belgesi",
+        "id": "4",
+        "text": "Taşınır Kayıt Yetkilisi tarafından hurdaya ayrılacak taşınır malların Çıkış TİFİ ve Hurdaya Ayırma Tutanağı hazırlanır.",
+        "type": "process"
+      },
+      {
+        "actor": "Hurda Komisyonu",
+        "document": "Komisyon Kararı ve TİF",
+        "id": "5",
+        "text": "Hurdaya Ayırma Tutanağı Komisyon Üyeleri ve Harcama Yetkilisi tarafından, Çıkış TİFİ Taşınır Kayıt Yetkilisi tarafından imzalanır.",
+        "type": "process"
+      },
+      {
+        "actor": "Taşınır Kayıt Yetkilisi",
+        "document": "EBYS",
+        "id": "6",
+        "text": "Hurdaya Ayırma Tutanağı ve Çıkış TİF'i Strateji Geliştirme Daire Başkanlığına bildirilir. Hurda taşınırlar hurdalığa konulur. Evraklar arşive kaldırılır.",
+        "type": "end"
+      }
+    ],
+    "title": "AKADEMİK BİRİMLER HURDAYA AYIRMA İŞ AKIŞ SÜRECİ"
+  },
+  {
+    "category": "idari",
+    "controls": "İş akışı tamamlanmadan önce Akademik birimdeki taşınan demirbaşlar ve sarf malzemelerin kontrolü ve Taşınır Mal Yönetmeliğine uygunluğu.",
+    "docNo": "DİS-096",
+    "file": "145372.pdf",
+    "owner": "Harcama Yetkilisi, Bölüm Başkanlıkları, Personel ve Taşınır Kayıt Yetkilisi",
+    "publishDate": "23.10.2018/75",
+    "purpose": "Bu iş akış sürecinin amacı Akademik Birim bünyesinde bulunan ofis, sınıf, laboratuvar vb. taşınmaları sırasında yürütülen faaliyetlerin her bir adımının sorumlusunu ve standart bir yöntem belirlemektir.",
+    "revision": "00",
+    "risks": "Taşınma işlemi sırasında meydana gelebilecek kazalar.",
+    "scope": "Bu süreç akışı, Akademik Birimler bünyesinde bulunan tüm taşınırları kapsar.",
+    "steps": [
+      {
+        "actor": "Bölüm Başkanlıkları veya Personel",
+        "document": "EBYS",
+        "id": "1",
+        "text": "Taşınmak istenen ofis, sınıf, laboratuvar vb. gerekçesi belirtilerek EBYS üzerinden Akademik Birimine bildirilir.",
+        "type": "start"
+      },
+      {
+        "actor": "Taşınır İstek Yetkilisi",
+        "document": "EBYS",
+        "id": "2",
+        "text": "Taşınma işlemine ait Akademik Birime gelen evrak Birim Sekreterleri tarafından Taşınır Kayıt Yetkilisine sevk edilir.",
+        "type": "process"
+      },
+      {
+        "actor": "Taşınır Kayıt Yetkilisi",
+        "document": "EBYS",
+        "id": "3",
+        "text": "Taşınma yer ve mekan durumuna bakılarak Harcama Yetkilisinin onayına sunulur.",
+        "type": "process"
+      },
+      {
+        "actor": "Taşınır Kayıt Yetkilisi",
+        "continueBranch": "yes",
+        "document": "EBYS",
+        "id": "4",
+        "noAction": "İlgili Bölüm Başkanlığına ve personele bilgi verilir.",
+        "text": "Harcama Yetkilisinin onayı var mı?",
+        "type": "decision",
+        "yesAction": "Süreç bir sonraki adımdan devam eder"
+      },
+      {
+        "actor": "Taşınır Kayıt Yetkilisi",
+        "document": "EBYS",
+        "id": "5",
+        "text": "Taşınma İşlemi ile ilgili gerekli çalışmalar yapılır.",
+        "type": "process"
+      },
+      {
+        "actor": "Taşınır Kayıt Yetkilisi",
+        "continueBranch": "yes",
+        "document": "EBYS",
+        "id": "6",
+        "noAction": "Bina Genel Hizmet Personeli tarafından taşınma gerçekleştirilir.",
+        "text": "Taşınma için araç ve şoföre ihtiyaç var mı?",
+        "type": "decision",
+        "yesAction": "Süreç bir sonraki adımdan devam eder"
+      },
+      {
+        "actor": "Taşınır Kayıt Yetkilisi",
+        "document": "EBYS",
+        "id": "7",
+        "text": "İdari ve Mali İşler Daire Başkanlığından araç ve şoför talep edilir.",
+        "type": "process"
+      },
+      {
+        "actor": "Taşınır Kayıt Yetkilisi",
+        "document": "",
+        "id": "8",
+        "text": "Taşınma İşlemi gerçekleştirildikten sonra taşınmak isteyen personele veya bölüm başkanına bilgi verir.",
+        "type": "end"
+      }
+    ],
+    "title": "AKADEMİK BİRİMLER TAŞINMA İŞLEMLERİ İŞ AKIŞ SÜRECİ"
+  },
+  {
+    "category": "akademik",
+    "controls": "Alım aşamalarında evrak kontrolü ve ilgili işleminin hatasız yapılması.",
+    "docNo": "DİS-097",
+    "file": "145373.pdf",
+    "owner": "Dekanlık/Müdürlük/Personel İşleri Birim Görevlisi/Bölüm Başkanlığı/Makam Sekreteri",
+    "publishDate": "23.10.2018/75",
+    "purpose": "Bu süreç akışının amacı, Araştırma Görevlisi alım işlemleri kapsamında yürütülen faaliyetlerin her bir aşaması için standart bir yöntem belirlemek.",
+    "revision": "01 (24.04.2026/163)",
+    "risks": "Eksik evrak bulunması durumunda atamanın iptali.",
+    "scope": "Bu süreç akışı, araştırma görevlisi alımı kapsamında yürütülen tüm faaliyetleri kapsar.",
+    "steps": [
+      {
+        "actor": "Personel İşleri Birim Görevlisi",
+        "document": "Müracaat Evrakı",
+        "id": "1",
+        "text": "Dekanlığa/Müdürlüğe, başvuru otomasyon sistemi üzerinden yapılan müracaatlar kontrol edilir.",
+        "type": "start"
+      },
+      {
+        "actor": "Personel İşleri Birim Görevlisi",
+        "document": "Ön Değerlendirme Formu",
+        "id": "2",
+        "text": "Akademik İlana başvuran adaylara ilişkin \"Ön Değerlendirme\" tabloları hazırlanarak Bölüm Başkanlığı tarafından belirlenen \"Ön Değerlendirme ve Giriş Sınav Jürisi\" üyelerine Başvuru Otomasyon Sistemi üzerinden gönderilir.",
+        "type": "process"
+      },
+      {
+        "actor": "Ön Değerlendirme ve Giriş Sınav Jürisi",
+        "document": "Başvuru Otomasyon Sistemi",
+        "id": "3",
+        "text": "Jüri tarafından yapılan ön değerlendirme sonucunda giriş sınavına çağrılacak aday listesi belirlenerek Başvuru Otomasyon Sistemine yüklenir.",
+        "type": "process"
+      },
+      {
+        "actor": "Ön Değerlendirme ve Giriş Sınav Jürisi",
+        "document": "Başvuru Otomasyon Sistemi",
+        "id": "4",
+        "text": "Ön Değerlendirme ve Giriş Sınav Jürisi tarafından yapılan sınav sonucunda \"Nihai Değerlendirme Formu\" hazırlanarak Başvuru Otomasyon Sistemine yüklenir.",
+        "type": "process"
+      },
+      {
+        "actor": "Bölüm Başkanlığı",
+        "document": "EBYS",
+        "id": "5",
+        "text": "Bölüm Başkanlığı nihai değerlendirme formunu inceler ve atanmaya hak kazanan adayları üst yazıyla Dekanlığa/Müdürlüğe bildirir.",
+        "type": "process"
+      },
+      {
+        "actor": "Bölüm Başkanlığı",
+        "continueBranch": "yes",
+        "document": "EBYS",
+        "id": "6",
+        "noAction": "Hiçbir aday yeterli puan barajını geçemediyse atama yapılmaz.",
+        "text": "Uygun mu?",
+        "type": "decision",
+        "yesAction": "Süreç bir sonraki adımdan devam eder"
+      },
+      {
+        "actor": "Personel İşleri Birim Görevlisi",
+        "document": "Birim Yönetim Kurulu Kararı/EBYS",
+        "id": "7",
+        "text": "Alınan Birim Yönetim Kurulu Kararı ile birlikte atanmaya hak kazanan adayların listesi Rektörlük Personel Daire Başkanlığına gönderilir.",
+        "type": "end"
+      }
+    ],
+    "title": "AKADEMİK BİRİMLER ARAŞTIRMA GÖREVLİSİ ALIMI İŞ AKIŞ SÜRECİ"
+  },
+  {
+    "category": "idari",
+    "controls": "İş akışı tamamlanmadan önce hazırlanan belgelerin Taşınır Mal Yönetmeliğine uygunluğu.",
+    "docNo": "DIS-098",
+    "file": "145374.pdf",
+    "owner": "Harcama Yetkilisi",
+    "publishDate": "23.10.2018/75",
+    "purpose": "Bu süreç akışının amacı, Taşınır Yıl Sonu İşlemleri için yürütülen her bir adımının sorumlusunu belirlemektir.",
+    "revision": "0",
+    "risks": "Sehven gerçekleşebilecek maddi hatalar, hatalı sayım, hatalı malzeme tanımlama, sayım esnasında karşılaşılabilecek kazalar.",
+    "scope": "Bu süreç akışı, akademik birimlerde bulunan tüm taşınır malzemeleri kapsar.",
+    "steps": [
+      {
+        "actor": "Taşınır Kayıt Yetkilisi",
+        "document": "EBYS",
+        "id": "1",
+        "text": "Sayım kurulu için Harcama Yetkilisinden Olur alınır.",
+        "type": "start"
+      },
+      {
+        "actor": "Taşınır Kayıt Yetkilisi",
+        "continueBranch": "yes",
+        "document": "EBYS",
+        "id": "2",
+        "noAction": "Sayım kurulu için Harcama Yetkilisinden yeniden Olur alınır.",
+        "text": "Uygun mu?",
+        "type": "decision",
+        "yesAction": "Süreç bir sonraki adımdan devam eder"
+      },
+      {
+        "actor": "Sayım Kurulu",
+        "document": "TKYS",
+        "id": "3",
+        "text": "Sayım Kurulu Fakülte envanterine kayıtlı tüm taşınırları sayar ve TKYS üzerinden sayım tutanakları oluşturulur. Tutanaklar Sayım Kurulu tarafından imzalanır. Eksik ya da fazla taşınır tespit edilmesi durumunda ilgili mevzuat hükümleri uygulanır.",
+        "type": "process"
+      },
+      {
+        "actor": "Taşınır Kayıt Yetkilisi",
+        "document": "Taşınır Teslim Belgesi",
+        "id": "4",
+        "text": "Taşınır Mal Yönetim Hesabı Cetveli ile Muhasebe kayıtları incelenir. Taşınır Mal Yönetim Hesabı Cetveli ile Muhasebe kayıtları arasında kuruş farkı oluşmuşsa, Kuruş Farkı Cetveli Hazırlanır. Taşınır Kayıt Yetkilisi, Taşınır Kontrol Yetkilisi ve Harcama Yetkilisi tarafından imzalanır.",
+        "type": "process"
+      },
+      {
+        "actor": "Taşınır Kayıt Yetkilisi",
+        "document": "TKYS",
+        "id": "5",
+        "text": "Sayım Tutanaklarına göre hesap ve yönetim cetvelleri hazırlanarak, Taşınır Kayıt Yetkilisi, Taşınır Kontrol Yetkilisi, Muhasebe Yetkilisine imzaya sunulur.",
+        "type": "process"
+      },
+      {
+        "actor": "Harcama Yetkilisi",
+        "continueBranch": "yes",
+        "document": "Sayım Kurulu Raporu, Hesap ve Yönetim Cetvelleri",
+        "id": "6",
+        "noAction": "Sayım Tutanaklarına göre hesap ve yönetim cetvelleri yeniden hazırlanarak imzaya sunulur.",
+        "text": "Uygun mu?",
+        "type": "decision",
+        "yesAction": "Süreç bir sonraki adımdan devam eder"
+      },
+      {
+        "actor": "Taşınır Kayıt Yetkilisi",
+        "document": "Sayım Kurulu Raporu, Hesap ve Yönetim Cetvelleri",
+        "id": "7",
+        "text": "İlgili Evraklar Strateji Geliştirme Daire Başkanlığına elden teslim edilir. EBYS üzerinden bildirim yapılır.",
+        "type": "end"
+      }
+    ],
+    "title": "AKADEMİK BİRİMLER YIL SONU İŞLEMLERİ İŞ AKIŞ SÜRECİ"
+  },
+  {
+    "category": "idari",
+    "controls": "İş akışı tamamlanmadan önce hazırlanan belgelerin Taşınır Mal Yönetmeliğine uygunluğu.",
+    "docNo": "DİS-099",
+    "file": "145375.pdf",
+    "owner": "Harcama Yetkilisi",
+    "publishDate": "23.10.2018/75",
+    "purpose": "Bu süreç akışının amacı, Taşınır Devretme için yürütülen faaliyetlerin her bir adımının sorumlusunu ve çıktısını da içeren standart bir yöntem belirlemektir.",
+    "revision": "00",
+    "risks": "Taşıma sırasında meydana gelebilecek kazalar, TKYS üzerinden alınan evraklardaki eksiklik.",
+    "scope": "Bu süreç akışı, Akademik birimlerde bulunan tüm taşınırları kapsar.",
+    "steps": [
+      {
+        "actor": "Taşınır Kayıt Yetkilisi",
+        "document": "EBYS",
+        "id": "1",
+        "text": "Taşınır malı talep eden birimden EBYS üzerinden istek yazısı gelir.",
+        "type": "start"
+      },
+      {
+        "actor": "Taşınır Kayıt Yetkilisi",
+        "document": "EBYS",
+        "id": "2",
+        "text": "Stoklar kontrol edilerek, Harcama Yetkilisi'nden istenen taşınırın devredilmesi konusunda izin alınır.",
+        "type": "process"
+      },
+      {
+        "actor": "Harcama Yetkilisi",
+        "continueBranch": "yes",
+        "document": "EBYS",
+        "id": "3",
+        "noAction": "İşlem Sonlandırılır.",
+        "text": "Uygun Mu?",
+        "type": "decision",
+        "yesAction": "Süreç bir sonraki adımdan devam eder"
+      },
+      {
+        "actor": "Taşınır Kayıt Yetkilisi",
+        "document": "TKYS",
+        "id": "4",
+        "text": "Taşınır, Taşınır Kayıt Yetkilisi tarafından Taşınır Kayıt Yönetim Sistemi üzerinden ilgili harcama birimine devredilir. Düzenlenen TİF TKYS üzerinden MYS'ye gönderilir. Taşınır ilgili harcama birimine teslim edilir.",
+        "type": "process"
+      },
+      {
+        "actor": "Taşınır Kayıt Yetkilisi",
+        "document": "TİF",
+        "id": "5",
+        "text": "Giriş ve Çıkış Taşınır İşlem Fişleri'nden (TİF) ikişer nüsha düzenlenerek, her biri ilgili birimlerde kalacak şekilde Taşınır Kayıt Yetkilileri tarafından imzalanır.",
+        "type": "process"
+      },
+      {
+        "actor": "Taşınır Kayıt Yetkilisi",
+        "document": "TİF",
+        "id": "6",
+        "text": "Dosyalar arşive kaldırılır.",
+        "type": "end"
+      }
+    ],
+    "title": "AKADEMİK BİRİMLER TAŞINIR DEVRETME İŞ AKIŞ SÜRECİ"
+  },
+  {
+    "category": "akademik",
+    "controls": "Gelen evrakların tarihleri ve mevzuata uygunluğu kontrol edilerek gündeme eklenir.",
+    "docNo": "DİS-118",
+    "file": "145459.pdf",
+    "owner": "Birim Kurulu, Personel İşleri Birim Görevlisi",
+    "publishDate": "25.10.2018/79",
+    "purpose": "Bu sürecin amacı, Birim Kurulunda alınacak kararlar kapsamında yürütülen faaliyetlerin her bir aşaması için standart bir yöntem belirlemek.",
+    "revision": "00",
+    "risks": "Kısıtlı zamanda yapılması gereken işlemlerin zamanından önce Birim Kuruluna sunulması.",
+    "scope": "Bu süreç akışı, Birim Kurulu Gündemi ve Kararlarını kapsamaktadır.",
+    "steps": [
+      {
+        "actor": "Personel İşleri Birim Görevlisi",
+        "document": "EBYS evrakları",
+        "id": "1",
+        "text": "Bölüm Başkanlıkları tarafından gönderilen ve Birim Kurulu Gündeminde görüşülüp karar alınması gereken evraklar kurul gündemine alınır.",
+        "type": "start"
+      },
+      {
+        "actor": "Birim Kurulu",
+        "document": "Gündem Maddeleri",
+        "id": "2",
+        "text": "Hazırlanan Gündem maddeleri, önceden tarihi belirlenip üyelere duyurulan toplantıda görüşülür.",
+        "type": "process"
+      },
+      {
+        "actor": "Birim Kurulu",
+        "document": "Karar Örneği",
+        "id": "3",
+        "text": "Birim Kuruluna Raportör tek tek gündem maddelerini okur ve onaylarına sunar.",
+        "type": "process"
+      },
+      {
+        "actor": "Birim Kurulu",
+        "continueBranch": "yes",
+        "document": "Karar Örneği",
+        "id": "4",
+        "noAction": "İlgili Yönetmeliklere göre incelenen ve ret kararı alınan evraklar ilgililere üst yazı bildirilir.",
+        "text": "Gündem maddesi uygun mu?",
+        "type": "decision",
+        "yesAction": "Süreç bir sonraki adımdan devam eder."
+      },
+      {
+        "actor": "Raportör",
+        "document": "EVRAK",
+        "id": "5",
+        "text": "Gündem maddelerine göre alınan kararlar Raportör tarafından yazılmak üzere ilgili personele teslim edilir.",
+        "type": "process"
+      },
+      {
+        "actor": "Personel İşleri Birim Görevlisi",
+        "document": "Kurul Kararları",
+        "id": "6",
+        "text": "Birim Kurulları imzalanmak üzere Birim Kurulu Üyelerine gönderilir.",
+        "type": "process"
+      },
+      {
+        "actor": "Personel İşleri Birim Görevlisi",
+        "document": "Kurul Kararları",
+        "id": "7",
+        "text": "İmzaları tamamlanan ilgili kurul kararları karar örnekleri çıkartılarak ilgili birimlere gönderilir ve Karar Defterlerine yapıştırılarak arşivlenir.",
+        "type": "end"
+      }
+    ],
+    "title": "AKADEMİK BİRİMLER BİRİM KURULU KARAR ALIMI İŞ AKIŞ SÜRECİ"
+  },
+  {
+    "category": "akademik",
+    "controls": "657 Sayılı Kanunun 105. maddesi.",
+    "docNo": "DİS-115",
+    "file": "145460.pdf",
+    "owner": "Dekanlık/Müdürlük/Personel İşleri Birim Görevlisi/Bölüm Sekreterliği",
+    "publishDate": "23.10.2018/75",
+    "purpose": "Bu süreç akışının amacı, hastalık izin işlemleri kapsamında yürütülen faaliyetlerin her bir aşaması için standart yöntem belirlemek.",
+    "revision": "01 (24.04.2026/163)",
+    "risks": "657 Sayılı Kanunun 10. maddesi ve diğer ilgili mevzuatlara aykırı alınan istirahat raporları reddedilir.",
+    "scope": "Bu süreç akışı, hastalık izin işlemleri kapsamında yürütülen tüm faaliyetleri kapsar.",
+    "steps": [
+      {
+        "actor": "Bölüm Sekreteri/Makam Sekreteri",
+        "document": "İstirahat Raporu",
+        "id": "1",
+        "text": "Mevzuata uygun istirahat raporları Bölüm Başkanlığı ya da Makam Sekreterinin evrak kaydından sonra Personel İşleri Birim Görevlisine gönderilir.",
+        "type": "start"
+      },
+      {
+        "actor": "Personel İşleri Birim Görevlisi",
+        "document": "İzin ve Vekalet Formu",
+        "id": "2",
+        "text": "İstirahat Raporunun mevzuata uygunluğunun kontrolü yapıldıktan sonra EBYS üzerinden “izin ve vekâlet formu” hazırlanarak imzalanması için birim amirine gönderilir.",
+        "type": "process"
+      },
+      {
+        "actor": "Birim Amiri",
+        "document": "İzin ve Vekalet Formu",
+        "id": "3",
+        "text": "İzin ve Vekâlet Formu ilgili birim en üst amiri tarafından incelenir.",
+        "type": "process"
+      },
+      {
+        "actor": "Birim Amiri",
+        "continueBranch": "yes",
+        "document": "İzin ve Vekalet Formu",
+        "id": "4",
+        "noAction": "İzin talebi reddedilir veya izin günleri güncellenmek üzere talep sahibi personele iade edilir.",
+        "text": "Mevzuata uygun mu?",
+        "type": "decision",
+        "yesAction": "Süreç bir sonraki adımdan devam eder."
+      },
+      {
+        "actor": "Personel Daire Başkanlığı",
+        "document": "Personel Web Otomasyonu",
+        "id": "5",
+        "text": "İmzaları tamamlanan form, Personel Web Otomasyonunda ilgili personelin raporlu günlerine otomatik olarak yansıtılır.",
+        "type": "end"
+      }
+    ],
+    "title": "AKADEMİK BİRİMLER HASTALIK İZNİ İŞ AKIŞ SÜRECİ"
+  },
+  {
+    "category": "akademik",
+    "controls": "Seçim ile ilgili işlemin hatasız yapılması.",
+    "docNo": "DİS-116",
+    "file": "145461.pdf",
+    "owner": "Birim Kurulu, Dekanlık/Müdürlük, Personel İşleri Birim Görevlisi",
+    "publishDate": "25.10.2018/79",
+    "purpose": "Bu sürecin amacı, Birim Yönetim Kurulunda görev yapacak Profesör, Doçent ve Dr. Öğr. Üy. temsilcilerin seçilmesi kapsamında yürütülen faaliyetlerin her bir aşaması için standart bir yöntem belirlemek.",
+    "revision": "00",
+    "risks": "Seçim aşamasında usule uygun olmayan bir süreç izlenmesi durumunda atamanın iptali.",
+    "scope": "Bu süreç akışı, Birim Yönetim Kuruluna Profesör, Doçent ve Dr. Öğr. Üyesi temsilcisi seçilmesini kapsamaktadır.",
+    "steps": [
+      {
+        "actor": "Dekan/Müdür",
+        "document": "EBYS",
+        "id": "1",
+        "text": "Dekan / Müdür Birim Yönetim Kuruluna Profesör, Doçent, Dr. Öğretim Üyesi temsilcisine üye seçmek üzere Fakülte Kurulu üyelerini toplantıya davet yazısı yazar.",
+        "type": "start"
+      },
+      {
+        "actor": "Dekanlık/Müdürlük",
+        "document": "Oy pusulası",
+        "id": "2",
+        "text": "Gizli oylama ile yapılacak seçim için, üye sayısı kadar mühürlü oy pusulası ve zarflar hazırlanır.",
+        "type": "process"
+      },
+      {
+        "actor": "Dekanlık/Müdürlük",
+        "document": "EVRAK",
+        "id": "3",
+        "text": "Birim kurul üyeleri toplanır.",
+        "type": "process"
+      },
+      {
+        "actor": "Dekanlık/Müdürlük",
+        "continueBranch": "yes",
+        "document": "EVRAK",
+        "id": "4",
+        "noAction": "Dekan tarafından seçim için başka bir tarih belirlenir.",
+        "text": "Yarıdan bir fazla katılım oldu mu?",
+        "type": "decision",
+        "yesAction": "Süreç bir sonraki adımdan devam eder."
+      },
+      {
+        "actor": "Dekanlık/Müdürlük",
+        "document": "EVRAK",
+        "id": "5",
+        "text": "Seçim gizli oyla yapılır ve sonuç açıklanır.",
+        "type": "process"
+      },
+      {
+        "actor": "Dekanlık/Müdürlük",
+        "document": "Seçim Tutanakları",
+        "id": "6",
+        "text": "Sayım işlemi sonucunda salt çoğunluğu sağlayan aday olup olmadığına bakılır.",
+        "type": "process"
+      },
+      {
+        "actor": "Dekanlık/Müdürlük",
+        "continueBranch": "yes",
+        "document": "Seçim Tutanakları",
+        "id": "7",
+        "noAction": "İlk turda salt çoğunluk sağlanmaz ise beşinci tura kadar devam eder. Beşinci turda da eşitlik varsa Dekan seçim yapar.",
+        "text": "Salt çoğunluk sağlandı mı?",
+        "type": "decision",
+        "yesAction": "Süreç bir sonraki adımdan devam eder."
+      },
+      {
+        "actor": "Personel İşleri Birim Görevlisi",
+        "document": "EBYS",
+        "id": "8",
+        "text": "Oylama sonucunda temsilci seçimine ait tutanak örnekleri üst yazı ile birlikte Personel Daire Başkanlığına bilgi olarak sunulur.",
+        "type": "end"
+      }
+    ],
+    "title": "AKADEMİK BİRİMLER FAKÜLTE YÖNETİM KURULU, PROFESÖR, DOÇENT İLE DR. ÖĞR. ÜYESİ TEMSİLCİSİ SEÇİMİ İŞ AKIŞ SÜRECİ"
+  },
+  {
+    "category": "akademik",
+    "controls": "Gelen evrakların tarihleri ve mevzuata uygunluğu kontrol edilerek Gündeme eklenir.",
+    "docNo": "DİS-117",
+    "file": "145462.pdf",
+    "owner": "Birim Yönetim Kurulu, Personel İşleri Birim Görevlisi",
+    "publishDate": "25.10.2018/79",
+    "purpose": "Bu sürecin amacı, Birim Yönetim Kurulunda alınacak kararlar kapsamında yürütülen faaliyetlerin her bir aşaması için standart bir yöntem belirlemek.",
+    "revision": "00",
+    "risks": "Kısıtlı zamanda yapılması gereken işlemlerin zamanından önce Birim Yönetim Kuruluna sunulması.",
+    "scope": "Bu süreç akışı, Birim Yönetim Kurulu Gündemi ve Kararlarını kapsamaktadır.",
+    "steps": [
+      {
+        "actor": "Personel İşleri Birim Görevlisi",
+        "document": "EBYS evrakları",
+        "id": "1",
+        "text": "Bölüm Başkanlıkları tarafından gönderilen ve Birim Yönetim Kurulu Gündeminde görüşülüp karar alınması gereken evraklar kurul gündemine alınır.",
+        "type": "start"
+      },
+      {
+        "actor": "Birim Yönetim Kurulu",
+        "document": "Gündem Maddeleri",
+        "id": "2",
+        "text": "Hazırlanan Gündem maddeleri, önceden tarihi belirlenip üyelere duyurulan toplantıda görüşülür.",
+        "type": "process"
+      },
+      {
+        "actor": "Birim Yönetim Kurulu",
+        "document": "Karar Örneği",
+        "id": "3",
+        "text": "Birim Yönetim Kuruluna Raportör tek tek gündem maddelerini okur ve onaylarına sunar.",
+        "type": "process"
+      },
+      {
+        "actor": "Birim Yönetim Kurulu",
+        "continueBranch": "yes",
+        "document": "Karar Örneği",
+        "id": "4",
+        "noAction": "İlgili Yönetmeliklere göre incelenen ve ret kararı alınan evraklar ilgililere üst yazı bildirilir.",
+        "text": "Gündem maddesi uygun mu?",
+        "type": "decision",
+        "yesAction": "Süreç bir sonraki adımdan devam eder."
+      },
+      {
+        "actor": "Raportör",
+        "document": "EVRAK",
+        "id": "5",
+        "text": "Gündem maddelerine göre alınan kararlar Raportör tarafından yazılmak üzere ilgili personele teslim edilir.",
+        "type": "process"
+      },
+      {
+        "actor": "Personel İşleri Birim Görevlisi",
+        "document": "Kurul Kararları",
+        "id": "6",
+        "text": "Birim Yönetim Kurulları imzalanmak üzere Birim Yönetim Kurulu Üyelerine gönderilir.",
+        "type": "process"
+      },
+      {
+        "actor": "Personel İşleri Birim Görevlisi",
+        "document": "Kurul Kararları",
+        "id": "7",
+        "text": "İmzaları tamamlanan ilgili kurul kararları karar örnekleri çıkartılarak ilgili birimlere gönderilir ve Karar Defterlerine yapıştırılarak arşivlenir.",
+        "type": "end"
+      }
+    ],
+    "title": "AKADEMİK BİRİMLER BİRİM YÖNETİM KURULU KARAR ALIMI İŞ AKIŞ SÜRECİ"
+  },
+  {
+    "category": "akademik",
+    "controls": "Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği",
+    "docNo": "DİS-113",
+    "file": "145471.pdf",
+    "owner": "Dekanlık/Müdürlük/Personel İşleri Birim Görevlisi/Bölüm Sekreterliği",
+    "publishDate": "23.10.2018/75",
+    "purpose": "Bu süreç akışının amacı, doktor öğretim üyesi görev uzatma işlemleri kapsamında yürütülen faaliyetlerin her bir aşaması için standart yöntem belirlemek.",
+    "revision": "01 (24.04.2026/163)",
+    "risks": "Eksik evrak bulunması durumunda görev süresi uzatma işleminin gerçekleşmemesi.",
+    "scope": "Bu süreç akışı, doktor öğretim üyesi görev uzatma işlemleri kapsamında yürütülen tüm faaliyetleri kapsar.",
+    "steps": [
+      {
+        "actor": "Personel İşleri Birim Görevlisi",
+        "document": "EBYS",
+        "id": "1",
+        "text": "Personel işleri birim görevlisi tarafından görev süresi sona erecek doktor öğretim üyeleri hakkında 2 ay önceden boş atanma formları ile bölüm başkanlıklarına yazılır.",
+        "type": "start"
+      },
+      {
+        "actor": "Doktor Öğretim Üyesi",
+        "document": "EBYS",
+        "id": "2",
+        "text": "Doktor öğretim üyeleri tarafından USB/CD formatında hazırlanan yayın dosyası EBYS üzerinden yazılan dilekçeye ek olarak Dekanlığa teslim edilir.",
+        "type": "process"
+      },
+      {
+        "actor": "Fakülte Atanma ve Yükseltilme Komisyonu",
+        "document": "Birim Jürisi Raporları",
+        "id": "3",
+        "text": "Dijital formattaki yayın dosyaları, Dekanlık tarafından belirlenen Fakülte Atanma ve Yükseltilme Komisyonuna teslim edilir.",
+        "type": "process"
+      },
+      {
+        "actor": "Fakülte Atanma ve Yükseltilme Komisyonu",
+        "continueBranch": "yes",
+        "document": "Birim Jürisi Raporları",
+        "id": "4",
+        "noAction": "İlgili öğretim üyesine iade edilerek eksikler giderilir.",
+        "text": "Uygun mu?",
+        "type": "decision",
+        "yesAction": "Süreç bir sonraki adımdan devam eder."
+      },
+      {
+        "actor": "Personel İşleri Birim Görevlisi",
+        "document": "Birim Yönetim Kurulu Kararı / EBYS",
+        "id": "5",
+        "text": "Fakülte Atama ve Yükseltilme Komisyonunca yeniden atanması uygun görülen doktor öğretim üyesi listesi Birim Yönetim Kurulu Kararıyla birlikte üst yazı ekinde Personel Daire Başkanlığına gönderilir.",
+        "type": "process"
+      },
+      {
+        "actor": "Personel Daire Başkanlığı",
+        "document": "EBYS",
+        "id": "6",
+        "text": "Personel Daire Başkanlığı tarafından Rektörlük Makamına Onaya sunulur.",
+        "type": "process"
+      },
+      {
+        "actor": "Personel Daire Başkanlığı",
+        "continueBranch": "yes",
+        "document": "EBYS",
+        "id": "7",
+        "noAction": "İlgilinin görev süresi uzatma işlemi yapılmadan ilişiği kesilir.",
+        "text": "Uygun mu?",
+        "type": "decision",
+        "yesAction": "Süreç bir sonraki adımdan devam eder."
+      },
+      {
+        "actor": "Personel Daire Başkanlığı",
+        "document": "Rektörlük Olur’u",
+        "id": "8",
+        "text": "Rektörlük Makamı tarafından imzalanan yeniden atanan akademik personelin Rektörlük Olur’u Fakülteye ve Strateji Geliştirme Daire Başkanlığına gönderilir.",
+        "type": "end"
+      }
+    ],
+    "title": "AKADEMİK BİRİMLER DR. ÖĞRETİM ÜYESİ GÖREV UZATMA SÜRECİ İŞ AKIŞ SÜRECİ"
+  },
+  {
+    "category": "akademik",
+    "controls": "2547 Sayılı Yükseköğretim Kanununun 34. maddesi",
+    "docNo": "DİS-114",
+    "file": "145472.pdf",
+    "owner": "YÖK / Dekanlık/Müdürlük/Personel Daire Başkanlığı / Personel İşleri Birim Görevlisi/Bölüm Sekreterliği",
+    "publishDate": "23.10.2018/75",
+    "purpose": "Bu süreç akışının amacı, sözleşmeli yabancı uyruklu öğretim üyesi alımı kapsamında yürütülen faaliyetlerin her bir aşaması için standart yöntem belirlemek.",
+    "revision": "01 (24.04.2026/163)",
+    "risks": "Eksik evrak bulunması durumunda atamanın iptali",
+    "scope": "Bu süreç akışı, sözleşmeli yabancı uyruklu öğretim üyesi alımı işlemleri kapsamında yürütülen tüm faaliyetleri kapsar.",
+    "steps": [
+      {
+        "actor": "Personel İşleri Birim Görevlisi",
+        "document": "EBYS",
+        "id": "1",
+        "text": "Bölüm Başkanlığı tarafından yabancı uyruklu alımına ilişkin müracaat evrakı içeren bölüm yazısı Dekanlığa/Müdürlüğe gönderilir.",
+        "type": "start"
+      },
+      {
+        "actor": "Yabancı Uyruklu Öğretim Üyesi",
+        "document": "EVRAK",
+        "id": "2",
+        "text": "Yabancı uyruklu doktor öğretim üyeleri tarafından USB/CD formatında hazırlanan yayın dosyası elden Dekanlığa teslim edilir.",
+        "type": "process"
+      },
+      {
+        "actor": "Fakülte Atanma ve Yükseltilme Komisyonu",
+        "document": "İlgili Form",
+        "id": "3",
+        "text": "Yayın dosyası, Dekanlık tarafından belirlenen Fakülte Atanma ve Yükseltilme Komisyonuna teslim edilir.",
+        "type": "process"
+      },
+      {
+        "actor": "Fakülte Atanma ve Yükseltilme Komisyonu",
+        "continueBranch": "yes",
+        "document": "İlgili Form",
+        "id": "4",
+        "noAction": "İlgili öğretim üyesine iade edilerek eksikler giderilir.",
+        "text": "Uygun mu?",
+        "type": "decision",
+        "yesAction": "Süreç bir sonraki adımdan devam eder."
+      },
+      {
+        "actor": "Dekanlık/Müdürlük",
+        "document": "2547 sayılı Yükseköğretim Kanunu",
+        "id": "5",
+        "text": "2547 sayılı Yükseköğretim Kanununun 23. maddesine göre biri o birimin yöneticisi, biri de o üniversite dışından olmak üzere üç profesör veya doçent tespit edilerek Bilim Jürisi oluşturulur.",
+        "type": "process"
+      },
+      {
+        "actor": "Personel İşleri Birim Görevlisi",
+        "document": "EBYS",
+        "id": "6",
+        "text": "Komisyon tarafından onaylanan yayın ve müracaat evrakı Bilim Jürilerine gönderilir.",
+        "type": "process"
+      },
+      {
+        "actor": "Bilim Jürisi",
+        "document": "Jüri Raporu",
+        "id": "7",
+        "text": "Bilim Jürileri adayın yayın ve çalışmalarını değerlendirir.",
+        "type": "process"
+      },
+      {
+        "actor": "Bilim Jürisi",
+        "continueBranch": "yes",
+        "document": "Jüri Raporu",
+        "id": "8",
+        "noAction": "Başvuru şartlarını taşımayan adaylara ilişkin olumsuz raporunu Dekanlık/Müdürlüğe bildirir.",
+        "text": "Uygun mu?",
+        "type": "decision",
+        "yesAction": "Süreç bir sonraki adımdan devam eder."
+      },
+      {
+        "actor": "Personel İşleri Birim Görevlisi",
+        "document": "Birim Yönetim Kurulu Gündemi",
+        "id": "9",
+        "text": "Bilim Jürisinden gelen jüri raporlarını gündem maddesine alır.",
+        "type": "process"
+      },
+      {
+        "actor": "Birim Yönetim Kurulu",
+        "document": "Birim Yönetim Kurulu Kararı",
+        "id": "10",
+        "text": "Birim Yönetim Kurulu kapalı zarfla gelen jüri raporlarını değerlendirir.",
+        "type": "process"
+      },
+      {
+        "actor": "Birim Yönetim Kurulu",
+        "continueBranch": "yes",
+        "document": "Birim Yönetim Kurulu Kararı",
+        "id": "11",
+        "noAction": "Uygun olmadığına dair görüş adaya ve Rektörlük Makamına arz eder.",
+        "text": "Uygun mu?",
+        "type": "decision",
+        "yesAction": "Süreç bir sonraki adımdan devam eder."
+      },
+      {
+        "actor": "Personel İşleri Birim Görevlisi",
+        "document": "EBYS",
+        "id": "12",
+        "text": "Alınan Birim Yönetim Kurulu Karar Örneği Personel Daire Başkanlığına gönderilir.",
+        "type": "process"
+      },
+      {
+        "actor": "Personel Daire Başkanlığı",
+        "document": "Üniversite Yönetim Kurulu Kararı",
+        "id": "13",
+        "text": "Personel Daire Başkanlığı yabancı uyruklu sözleşmeli personel alımına ilişkin müracaat evrakı, yayın dosyası ve jüri raporlarını Üniversite Yönetim Kurulu Kararı ile YÖK’e gönderir.",
+        "type": "process"
+      },
+      {
+        "actor": "YÖK",
+        "document": "EBYS",
+        "id": "14",
+        "text": "YÖK tarafından dosya incelenir.",
+        "type": "process"
+      },
+      {
+        "actor": "YÖK",
+        "continueBranch": "yes",
+        "document": "EBYS",
+        "id": "15",
+        "noAction": "Üniversitemize uygun değildir yazısı gönderilir.",
+        "text": "Uygun mu?",
+        "type": "decision",
+        "yesAction": "Süreç bir sonraki adımdan devam eder."
+      },
+      {
+        "actor": "Personel Daire Başkanlığı",
+        "document": "EBYS",
+        "id": "16",
+        "text": "Ataması uygun görülen yabancı uyruklu öğretim elemanıyla TİP Sözleşme imzalanabilmesi için gerekli “İzin Belgesi” ve “İkamet Belgesi” harçlarının yatırılmasına ilişkin Dekanlığa/Müdürlüğe üst yazı yazılır.",
+        "type": "process"
+      },
+      {
+        "actor": "Personel İşleri Birim Görevlisi",
+        "document": "EBYS",
+        "id": "17",
+        "text": "Dekanlık/Müdürlük tarafından “İzin Belgesi” ve “İkamet Belgesi” harçları yatırılmasına ilişkin dekontlar Personel Daire Başkanlığına gönderilir.",
+        "type": "process"
+      },
+      {
+        "actor": "Personel Daire Başkanlığı",
+        "document": "TİP SÖZLEŞME",
+        "id": "18",
+        "text": "3 Nüsha Tip Sözleşme Rektör tarafından imzalanarak atanma süreci tamamlanır.",
+        "type": "end"
+      }
+    ],
+    "title": "AKADEMİK BİRİMLER SÖZLEŞMELİ YABANCI UYRUKLU ÖĞRETİM ÜYESİ ALIMI İŞ AKIŞ SÜRECİ"
+  }
+]

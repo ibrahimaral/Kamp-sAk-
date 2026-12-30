@@ -1,0 +1,107 @@
+:root {
+  /* BŞEÜ Official Corporate Color System */
+  --bseu-bordo: #7A1628;
+  --bseu-bordo-hover: #961D33;
+  --bseu-bordo-soft: #F9ECEF;
+  --bseu-bordo-border: rgba(122, 22, 40, 0.22);
+
+  --bseu-navy: #0F1E3A;
+  --bseu-navy-mid: #1B315A;
+  --bseu-navy-soft: #EDF1F8;
+  --bseu-navy-border: rgba(15, 30, 58, 0.14);
+
+  --bseu-white: #FFFFFF;
+  --bseu-surface: #F7F8FB;
+  --bseu-ink: #0F1E3A;
+  --bseu-muted: #52607A;
+
+  --glass-bg: rgba(255, 255, 255, 0.92);
+  --glass-navy: rgba(15, 30, 58, 0.92);
+  --shadow-soft: 0 10px 30px rgba(15, 30, 58, 0.14);
+  --shadow-lg: 0 24px 60px rgba(15, 30, 58, 0.28);
+
+  --font-display: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+
+  /* Accessible custom scrollbar colors (>= 3:1 contrast) */
+  --scrollbar-thumb: #6b7892;
+  --scrollbar-track: #edf1f8;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  font-family: var(--font-body);
+  color: var(--bseu-ink);
+  background: #dfe9f5;
+  -webkit-font-smoothing: antialiased;
+}
+
+.app-root {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.campus-canvas-shell {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* ============================================================================
+   Standard + Fallback Custom Scrollbar Styling (Modern Web Guidance)
+   ============================================================================ */
+.scroller {
+  scrollbar-width: thin;
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+}
+
+@supports not (scrollbar-color: auto) {
+  .scroller {
+    scrollbar-width: auto;
+  }
+
+  .scroller::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  .scroller::-webkit-scrollbar-thumb {
+    background: var(--scrollbar-thumb);
+    border-radius: 999px;
+  }
+
+  .scroller::-webkit-scrollbar-track {
+    background: var(--scrollbar-track);
+  }
+}
+
+/* Shared Keyboard Focus Outlines */
+.stage-pill:focus-visible,
+.global-search-trigger:focus-visible,
+.directory-toggle-btn:focus-visible,
+.camera-preset-btn:focus-visible,
+.toolbar-icon-btn:focus-visible,
+.campus-pin-btn:focus-visible,
+.directory-item:focus-visible,
+.drawer-close-btn:focus-visible,
+.drawer-nav-btn:focus-visible,
+.workflow-tab-btn:focus-visible,
+.gsearch-scope-btn:focus-visible,
+.gsearch-close-btn:focus-visible {
+  outline: 2.5px solid var(--bseu-bordo);
+  outline-offset: 2px;
+}
